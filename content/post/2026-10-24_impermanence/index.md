@@ -81,9 +81,13 @@ En septembre 2023, un pan de montagne s'effondre dans un fjord du Groenland, fra
 - Œuvre : *Impermanence*, 2026, installation plastique, visuelle et sonore (cinq sculptures d'eau).
 - Équipe artistique : Étienne Rey, artiste plasticien ; Max Bruckert, compositeur ; Julien Réveillon et Hakim Hamdani, scientifiques ; Manoeuvre, constructeur ; Sylvain Garnavault, conception mécatronique.
 - Développement du projet et mise en réseau : Oblique/s.
-- Partenariats : INSA Rouen Normandie, CORIA (Université de Rouen).
-- Coproduction : CHRONIQUES (Pôle régional de la création en environnement numérique, Région PACA), Station Mir, Ososphère et GMEM (Centre national de création musicale), dans le cadre de la plateforme CHRONIQUES CRÉATIONS.
+- Coordination technique déléguée : Manœuvre.
+- Partenariats : INSA Rouen Normandie, Oblique/s, Sylvain Garnavault (The Bearded Lab), Laboratoire CORIA (Université de Rouen).
+- Coproduction : GMEM – Centre national de création musicale, Festival ]interstice[ Station Mir, Ososphère.
+- Un projet plateforme CHRONIQUES CRÉATIONS.
 - Projet art/science réalisé dans le cadre du Millénaire de la ville de Caen 2025.
+
+{{< figure src="impermanence-exposition.png" title="Étienne Rey, *Impermanence*, 2026, exposition au Centre de la Vieille Charité. Crédit image : Laurent Perrinet." alt="Vue de l'installation Impermanence : cinq sculptures d'eau illuminées en bleu dans une salle de musée voûtée." >}}
 
 {{< figure src="F_impermanence.jpg" title="Cartel d'*Impermanence* dans l'exposition *Souffles terrestres*. Crédit image : Laurent Perrinet." alt="Cartel rétroéclairé de l'œuvre Impermanence d'Étienne Rey, avec le texte de présentation et le logo Chroniques Créations." >}}
 
@@ -96,6 +100,9 @@ En septembre 2023, un pan de montagne s'effondre dans un fjord du Groenland, fra
 - Co-organisation : CHRONIQUES et Ville de Marseille, dans le cadre de la Biennale des imaginaires numériques.
 - Lieu : Centre de la Vieille Charité, 2 rue de la Charité, 13002 Marseille.
 - Dates : du 24 octobre au 13 décembre 2026, du mardi au dimanche de 9 h à 18 h ; entrée gratuite.
+- Rencontre et visite : mercredi 2 décembre 2026, 17 h > 19 h, en présence de l'artiste ; inscription sur le site de la biennale.
+
+© Étienne Rey, ADAGP Paris 2026
 
 ### Voir aussi
 
