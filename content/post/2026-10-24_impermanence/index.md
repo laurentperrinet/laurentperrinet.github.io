@@ -87,7 +87,7 @@ En septembre 2023, un pan de montagne s'effondre dans un fjord du Groenland, fra
 - Un projet plateforme CHRONIQUES CRÉATIONS.
 - Projet art/science réalisé dans le cadre du Millénaire de la ville de Caen 2025.
 
-{{< figure src="impermanence-exposition.png" title="Étienne Rey, *Impermanence*, 2026, exposition au Centre de la Vieille Charité. Crédit image : Laurent Perrinet." alt="Vue de l'installation Impermanence : cinq sculptures d'eau illuminées en bleu dans une salle de musée voûtée." >}}
+{{< figure src="impermanence-exposition.png" title="Étienne Rey, *Impermanence*, 2026, exposition au Centre de la Vieille Charité." alt="Vue de l'installation Impermanence : cinq sculptures d'eau illuminées en bleu dans une salle de musée voûtée." >}}
 
 {{< figure src="F_impermanence.jpg" title="Cartel d'*Impermanence* dans l'exposition *Souffles terrestres*. Crédit image : Laurent Perrinet." alt="Cartel rétroéclairé de l'œuvre Impermanence d'Étienne Rey, avec le texte de présentation et le logo Chroniques Créations." >}}
 
