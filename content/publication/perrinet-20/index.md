@@ -47,7 +47,7 @@ tags:
 - retinotopy
 publication: '*The Philosophy and Science of Predictive Processing*'
 publication_types:
-- inbook
+- chapter
 doi: 10.5040/9781350099784.ch-005
 links:
 - name: HAL

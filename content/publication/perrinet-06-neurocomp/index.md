@@ -33,7 +33,7 @@ tags:
 - motion-perception
 publication: '*1ère conférence francophone NEUROsciences COMPutationnelles - NeuroComp*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

@@ -37,7 +37,7 @@ categories:
 tags:
 - motion-perception
 - predictive-coding
-publication: '*European Conference on Visual Perception 2024*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
 - paper-conference
 links:

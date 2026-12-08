@@ -40,7 +40,7 @@ tags:
 - spiking-neural-networks
 publication: '*Eighth Göttingen Meeting of the German Neuroscience Society*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

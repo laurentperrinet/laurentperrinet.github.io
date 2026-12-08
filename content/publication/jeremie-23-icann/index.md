@@ -25,12 +25,14 @@ tags:
 publication: '*32nd International Conference on Artificial Neural Networks (ICANN
   2023)*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1007/978-3-031-44207-0_52
 image:
   focal_point: Smart
   preview_only: false
 links:
+- name: HAL
+  url: https://hal.science/hal-04233656
 - name: URL
   url: https://laurentperrinet.github.io/publication/jeremie-23-icann
 grants:

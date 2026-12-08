@@ -37,7 +37,7 @@ tags:
 - neuromorphic-computing
 publication: '*Computational and Systems Neuroscience (Cosyne) 2021*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

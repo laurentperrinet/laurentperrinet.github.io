@@ -35,7 +35,7 @@ projects:
 - codde
 publication: '*Complex Networks: from theory to interdisciplinary applications*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/perrinet-16-networks

@@ -37,7 +37,7 @@ tags:
 - homeostasis
 - neuromorphic-computing
 - spiking-neural-networks
-publication: Neural Networks
+publication: '*Neural Networks*'
 publication_types:
 - article-journal
 doi: 10.1016/j.neunet.2024.106415

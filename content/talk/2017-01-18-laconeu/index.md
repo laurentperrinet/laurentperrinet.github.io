@@ -9,7 +9,7 @@ categories:
 - NeuroAI & Machine Learning
 publication: '*Workshop on Computational Neuroscience entitled "New trends and challenges
   for 2030"*'
-event: Workshop on Computational Neuroscience \"New trends and challenges for 2030\"
+event: Workshop on Computational Neuroscience "New trends and challenges for 2030"
 event_url: http://cinv.uv.cl/laconeu-workshop
 location: Valparaiso (Chile)
 links:

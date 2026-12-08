@@ -13,7 +13,7 @@ tags:
 - motion-perception
 publication: '*ICMS 2015 conference*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - anr-trajectory
 - motion-clouds

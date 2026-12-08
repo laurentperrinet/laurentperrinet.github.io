@@ -43,7 +43,7 @@ projects:
 - doc-2-amu
 publication: '*SPARS2017, Lisbon*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - doc-2-amu
 links:

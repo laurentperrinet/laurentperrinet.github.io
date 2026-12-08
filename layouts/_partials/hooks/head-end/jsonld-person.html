@@ -1,0 +1,12 @@
+{{/* Person JSON-LD on the homepage (the site is about one person) and on author profile pages. */}}
+{{ $author := false }}
+{{ if .IsHome }}
+  {{ $author = index (first 1 (where (where site.Pages "Section" "authors") "Params.superuser" true)) 0 }}
+{{ else if and (eq .Type "authors") (eq .Kind "term") .File }}
+  {{ $author = . }}
+{{ end }}
+{{ with $author }}
+<script type="application/ld+json">
+{{ partial "lp/person-jsonld.html" . | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{ end }}

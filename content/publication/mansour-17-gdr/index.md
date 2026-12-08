@@ -43,7 +43,7 @@ projects:
 - pace-itn
 publication: '*GDR Vision, Lille, 2017*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/mansour-17-gdr

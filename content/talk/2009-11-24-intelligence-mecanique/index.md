@@ -4,10 +4,10 @@ date: 2009-11-24 18:30:00
 authors:
 - Laurent U Perrinet
 - Thierry Viéville
-abstract: 'Nous parlerons de cette partie \"mécanique\" du cerveau animal ou humain
+abstract: 'Nous parlerons de cette partie "mécanique" du cerveau animal ou humain
   qui permet de percevoir les mouvements et de ... survivre au sein de l''environnement.
   On verra, par exemple, que notre cerveau peut-être plus rapide que nous, qu''il
-  y a des solutions \"stupides\" qui marchent remarquablement bien pour sortir d''un
+  y a des solutions "stupides" qui marchent remarquablement bien pour sortir d''un
   labyrinthe, et qui si la grenouille sait gober une mouche bien mieux qu''un robot
   ... elle n''est pas plus maligne ! Parce que ce qu''il ne faut pas confondre ici
   c''est la différence entre calculer et penser, entre intelligence et algorithmes.

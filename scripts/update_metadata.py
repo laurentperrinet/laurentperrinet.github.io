@@ -172,7 +172,7 @@ def import_bibtex(
                 parsed_yaml.pop("time_start", None)
                 parsed_yaml.pop("time_end", None)
 
-            elif type == 'Publications':
+            elif type == 'publications':
 
                 # Convert Bibtex publication type to the universal CSL standard, defaulting to `manuscript`
                 default_csl_type = "manuscript"
@@ -185,11 +185,17 @@ def import_bibtex(
                     publication = "*" + clean_bibtex_str(entry["booktitle"]) + "*"
                 elif "journal" in entry:
                     publication = "*" + clean_bibtex_str(entry["journal"]) + "*"
+                elif "journaltitle" in entry:  # biblatex name of `journal`
+                    publication = "*" + clean_bibtex_str(entry["journaltitle"]) + "*"
                 elif "publisher" in entry:
                     publication = "*" + clean_bibtex_str(entry["publisher"]) + "*"
                 else:
                     publication = ""
-                parsed_yaml["publication"] = publication
+                # an entry without a venue gets no `publication` key, rather than `publication: ''`
+                if publication:
+                    parsed_yaml["publication"] = publication
+                else:
+                    parsed_yaml.pop("publication", None)
 
             if 'keywords' in entry:
                 parsed_yaml['tags'] = clean_bibtex_tags(entry["keywords"], normalize)
@@ -323,14 +329,44 @@ def clean_bibtex_authors(author_str):
         authors.append(" ".join(first_names) + " " + last_name)
 
     return authors
+# Inline math (rendered by the site's math support) and URLs are copied verbatim.
+VERBATIM = re.compile(r'(\$[^$]*\$|https?://\S+)')
+# Degrees typed in math mode, as in `20$\,^∘$` or `20$^{\circ}$`.
+DEGREE = re.compile(r'\$(?:\\,)?\s*\^\{?(?:∘|\\circ)\}?\$')
+
+
 def clean_bibtex_str(s):
-    """Clean BibTeX string and escape TOML special characters"""
-    s = s.replace("\\", "")
-    s = s.replace('"', '\\"')
-    s = s.replace("{", "").replace("}", "")
+    """Turn a BibTeX field (already through `convert_to_unicode`) into Markdown text.
+
+    The result is stored in YAML front matter by `yaml.dump`, which does its own quoting,
+    so quotes are not escaped here.
+
+    Args:
+        s (str): BibTeX field value, possibly with LaTeX markup.
+
+    Returns:
+        str: one-line Markdown text. Outside inline math and URLs, `\\emph{x}`/`\\textit{x}`/`{\\em x}`
+        become `*x*`, `\\textbf{x}`/`{\\bf x}` become `**x**`, `---`/`--` become em/en dashes and `~` a
+        no-break space; remaining backslashes and braces are dropped. Inline math is kept, except
+        `$<$`, `$>$` and degrees, which become plain characters.
+    """
     s = s.replace("\t", " ").replace("\n", " ").replace("\r", "")
-    s = s.replace("$ell_1$", "$\\ell_1$")
-    return s
+    s = s.replace("$<$", "<").replace("$>$", ">")
+    s = DEGREE.sub("°", s)
+    parts = VERBATIM.split(s)
+    # split() with one capturing group alternates text (even indices) and verbatim chunks (odd)
+    for i in range(0, len(parts), 2):
+        t = parts[i]
+        t = re.sub(r'\\(?:emph|textit)\{([^{}]*)\}', r'*\1*', t)
+        t = re.sub(r'\{\\(?:em|it)\s+([^{}]*)\}', r'*\1*', t)
+        t = re.sub(r'\\textbf\{([^{}]*)\}', r'**\1**', t)
+        t = re.sub(r'\{\\bf\s+([^{}]*)\}', r'**\1**', t)
+        t = t.replace("---", "—").replace("--", "–")
+        t = t.replace("~", "\u00a0")
+        t = t.replace("\\%", "%").replace("\\&", "&").replace("\\_", "_")
+        t = t.replace("\\", "").replace("{", "").replace("}", "")
+        parts[i] = t
+    return "".join(parts)
 def clean_bibtex_tags(s, normalize=False):
     """Clean BibTeX keywords and convert to TOML tags"""
 
@@ -353,7 +389,9 @@ def month2number(month):
             return str(list(calendar.month_abbr).index(month_abbr)).zfill(2)
         except ValueError:
             log.error("Please update the entry with a valid month.")
-for type, pub_dir in zip(['talks', 'publications'],
-                         ['../content/talk', '../content/publication']):
-    bibtex = f'../../perrinet_curriculum-vitae.tex/LaurentPerrinet_{type}.bib'
-    import_bibtex(bibtex, pub_dir, overwrite=True, verbose=True)
+# guarded so that tests can import the helpers without rewriting every page
+if __name__ == "__main__":
+    for type, pub_dir in zip(['talks', 'publications'],
+                             ['../content/talk', '../content/publication']):
+        bibtex = f'../../perrinet_curriculum-vitae.tex/LaurentPerrinet_{type}.bib'
+        import_bibtex(bibtex, pub_dir, overwrite=True, verbose=True)

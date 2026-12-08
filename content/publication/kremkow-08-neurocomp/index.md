@@ -14,8 +14,11 @@ tags:
 - large-scale-networks
 publication: '*Proceedings of NeuroComp08, Marseille*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
+links:
+- name: HAL
+  url: https://hal.science/hal-00331560
 ---
 * see this subsequent paper in the [Journal of Computational Neuroscience]({{< ref "/publication/kremkow-10-jcns/index.md" >}})

@@ -17,7 +17,7 @@ projects:
 publication: '*Grenoble Workshop on Models and Analysis of Eye Movements, Grenoble,
   France*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: Code
   url: https://github.com/invibe/ANEMO

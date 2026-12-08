@@ -31,7 +31,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of the FENS Forum 2024*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

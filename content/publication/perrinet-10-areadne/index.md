@@ -11,7 +11,7 @@ tags:
 - motion-perception
 publication: '*Proceedings of AREADNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

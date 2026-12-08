@@ -13,9 +13,9 @@ categories:
 - Computational Neuroscience
 tags:
 - spiking-neural-networks
-publication: '*Perception*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

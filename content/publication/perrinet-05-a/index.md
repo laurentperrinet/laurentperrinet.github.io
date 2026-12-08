@@ -23,7 +23,7 @@ abstract: 'The integration of information is essential to measure the exact 2D m
   this family of contrast response functions can be predicted from the probability
   distributions of 1D and 2D motion signals for each type of stimulus. Indeed, this
   formulation may explain contrast response functions that could not be explained
-  by a simple bayesian model (Weiss et al., 2002 em Nature Neuroscience bf 5 , 598--604)
+  by a simple bayesian model (Weiss et al., 2002 em Nature Neuroscience bf 5 , 598–604)
   and gives a quantitative argument to study how local information with different
   relative ambiguities values may be pooled to provide an integrated response of the
   system. Finally, we formulate how different spatial information may be pooled and
@@ -39,9 +39,9 @@ categories:
 tags:
 - eye-movements
 - motion-perception
-publication: '*Perception*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

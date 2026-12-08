@@ -28,6 +28,8 @@ image:
 links:
 - name: Notebook
   url: https://spikeai.github.io/2023_GrimaldiPerrinet_HeterogeneousDelaySNN/
+- name: HAL
+  url: https://hal.science/hal-04204322
 - name: Code
   url: https://github.com/SpikeAI/2023_GrimaldiPerrinet_HeterogeneousDelaySNN
 - name: URL

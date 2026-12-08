@@ -41,7 +41,7 @@ tags:
 - motion-perception
 publication: '*Journal of Vision*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/11.11.749
 links:
 - name: URL

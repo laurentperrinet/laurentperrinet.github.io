@@ -42,10 +42,10 @@ abstract: 'Oriented edges in images of natural scenes tend to be aligned in coll
   the arrangement of horizontal connections in tree shrew striate cortex Journal of
   Neuroscience 17:2112-27. E.M. Callaway and L.C. Katz (1990) Emergence and refinement
   of clustered horizontal connections in cat striate cortex. Journal of Neuroscience
-  10:1134--53. Y. Choe and R. Miikkulainen (2004) Contour integration and segmentation
+  10:1134–53. Y. Choe and R. Miikkulainen (2004) Contour integration and segmentation
   with self-organized lateral connections Biological Cybernetics 90:75-88. D.J. Field,
   A. Hayes, and R.F. Hess (1993) Contour integration by the human visual system: Evidence
-  for a local s̈̈ociation field̈s̈̈ion Research 33:173--93. W.S. Geisler, J.S. Perry,
+  for a local "association field". Vision Research 33:173–93. W.S. Geisler, J.S. Perry,
   B.J. Super, and D.P. Gallogly (2001) Edge co-occurrence in natural images predicts
   contour grouping performance. Vision Research 41:711-24.'
 featured: false
@@ -60,7 +60,7 @@ tags:
 - sparse-coding
 publication: '*Proceedings of the Society for Neuroscience conference*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/perrinet-11-sfn

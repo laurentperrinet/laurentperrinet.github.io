@@ -24,7 +24,7 @@ tags:
 - vision
 publication: '*Biologically Inspired Computer Vision*'
 publication_types:
-- inbook
+- chapter
 doi: 10.1002/9783527680863.ch1
 links:
 - name: URL

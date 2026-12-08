@@ -16,7 +16,7 @@ tags:
 - motion-perception
 publication: '*GDR Vision, Lille, 2017*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: PDF
   url: https://github.com/chloepasturel/AnticipatorySPEM/raw/master/2017-10-13_Poster_GDR2017/Pasturel_etal2017gdr.pdf

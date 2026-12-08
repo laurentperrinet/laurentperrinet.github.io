@@ -36,7 +36,7 @@ categories:
 tags:
 - predictive-coding
 publication_types:
-- manuscript
+- article-journal
 doi: 10.1038/s41467-025-63786-4
 links:
 - name: PDF
@@ -49,6 +49,7 @@ links:
   url: https://www.nature.com/articles/s41467-025-63786-4
 - name: arXiv
   url: https://arxiv.org/abs/2410.15217
+publication: '*Nature Communications*'
 ---
 The lead author, Jason Eshragian, speaks most clearly about it: 
 

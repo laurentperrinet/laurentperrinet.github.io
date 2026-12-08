@@ -39,7 +39,7 @@ tags:
 - neuromorphic-computing
 publication: '*VSS Conference Abstract*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/13.9.354
 links:
 - name: URL

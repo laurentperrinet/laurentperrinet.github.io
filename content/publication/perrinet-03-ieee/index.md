@@ -38,6 +38,8 @@ publication_types:
 - article-journal
 doi: 10.1109/TNN.2004.833303
 links:
+- name: HAL
+  url: https://hal.science/hal-00110803
 - name: URL
   url: https://ieeexplore.ieee.org/document/1333080
 - name: arXiv

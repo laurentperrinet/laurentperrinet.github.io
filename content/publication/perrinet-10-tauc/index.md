@@ -22,7 +22,7 @@ tags:
 publication: '*LADISLAV TAUC and GDR MSPC NEUROSCIENCES CONFERENCE, From Mathematical
   Image Analysis to Neurogeometry of the Brain*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/perrinet-10-tauc/

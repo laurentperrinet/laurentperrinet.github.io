@@ -40,6 +40,8 @@ publication_types:
 - article-journal
 doi: 10.1162/neco_a_01325
 links:
+- name: HAL
+  url: https://hal.science/hal-02986570
 - name: Code
   url: https://github.com/VictorBoutin/SPC_2L
 - name: URL

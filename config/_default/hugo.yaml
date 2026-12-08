@@ -50,8 +50,15 @@ permalinks:
   grants: '/grant/:slug/'
   publication_types: '/publication-type/:slug/'
 disableAliases: true
+outputFormats:
+  # /llms.txt: Markdown summary of the site for AI tools (https://llmstxt.org), from layouts/home.llms.txt
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
 outputs:
-  home: [HTML, RSS, JSON, WebAppManifest]
+  home: [HTML, RSS, JSON, WebAppManifest, llms]
   section: [HTML, RSS]
 imaging:
   resampleFilter: Lanczos

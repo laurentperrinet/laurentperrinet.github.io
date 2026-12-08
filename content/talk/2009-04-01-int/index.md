@@ -14,8 +14,8 @@ abstract: ' Moving the eyes rapidly to track a visual object moving in a clutter
   inferences which are dynamically resolving the veridical speed of a moving object.
   We will illustrate this method by showing how ambiguous local information can be
   merged to give raise to a global response which resolves the aperture problem. Using
-  this theoretical approach \"in computo\", we will illustrate how we may better understand
-  results which are observed \"in vivo\" (optical imaging) as a neural code linking
+  this theoretical approach "in computo", we will illustrate how we may better understand
+  results which are observed "in vivo" (optical imaging) as a neural code linking
   actively sensation and behavior.'
 featured: false
 categories:

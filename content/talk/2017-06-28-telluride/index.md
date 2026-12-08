@@ -11,8 +11,8 @@ tags:
 - neuromorphic-computing
 publication: '*Workshop on Computational Neuroscience entitled "New trends and challenges
   for 2030"*'
-event: Workshop on Computational Neuroscience entitled \"Neuromorphic Event-based
-  Compound Eyes and Vision\"\"
+event: Workshop on Computational Neuroscience entitled "Neuromorphic Event-based Compound
+  Eyes and Vision""
 event_url: http://telluride.iniforum.ch/2017/workgroups/neuromorphic-event-based-compound-eyes-and-vision/
 location: Telluride, CO
 links:

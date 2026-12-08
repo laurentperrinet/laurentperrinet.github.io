@@ -31,14 +31,17 @@ categories:
 tags:
 - predictive-coding
 - spiking-neural-networks
-publication: '*ICANN Special Session on Recent Advances in Spiking Neural Networks*'
+publication: '*32nd International Conference on Artificial Neural Networks (ICANN
+  2023)-  Special Session on Recent Advances in Spiking Neural Networks*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1007/978-3-031-44207-0_31
 image:
   focal_point: Smart
   preview_only: false
 links:
+- name: HAL
+  url: https://hal.science/hal-05552596
 - name: Code
   url: https://github.com/laurentperrinet/2023-09-27_HDSNN-ICANN
 - name: arXiv

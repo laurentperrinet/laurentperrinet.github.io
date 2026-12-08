@@ -4,8 +4,8 @@ date: 2019-01-10 09:30:00
 authors:
 - Laurent U Perrinet
 abstract: Le jeudi 10 janvier 2019, je suis venu échanger au côté de Serge Dentin
-  autour de films traitant du rapport fiction/réel, des illusion visuelles (\" Qu'est
-  ce qu'une image? \"), des rapports d'échelles, de la perception, ... et qui sont
+  autour de films traitant du rapport fiction/réel, des illusion visuelles (" Qu'est
+  ce qu'une image? "), des rapports d'échelles, de la perception, ... et qui sont
   projetés lors de la séance, avec les élèves de deux classes de 4ème. Une occasion
   aussi de parler du métier de chercheur.
 featured: false

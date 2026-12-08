@@ -7,11 +7,11 @@ authors:
 - Laurent U Perrinet
 abstract: 'Most studies of cor tical network dynamics are either based on purely random
   wiring or neighborhood couplings, e.g., [Kumar, Schrader, Aer tsen, Rotter, 2008,
-  Neural Computation 20, 1--43]. Neuronal connections in the cor tex, however, show
+  Neural Computation 20, 1–43]. Neuronal connections in the cor tex, however, show
   a complex spatial pattern composed of local and long-range connections, the latter
   featuring a so-called patchy projection pattern, i.e., spatially clustered synapses
-  [Binzegger, Douglas, Martin, 2007, J. Neurosci. 27(45), 12242--12254]. The idea
-  of our project is to provide and to analyze probabilistic network models that more
+  [Binzegger, Douglas, Martin, 2007, J. Neurosci. 27(45), 12242–12254]. The idea of
+  our project is to provide and to analyze probabilistic network models that more
   adequately represent horizontal connectivity in the cor tex. In particular, we investigate
   the effect of specific projection patterns on the dynamical state space of cor tical
   networks. Assuming an enlarged spatial scale we employ a distance dependent connectivity
@@ -54,7 +54,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of COSYNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 doi: 10.3389/conf.neuro.06.2009.03.207

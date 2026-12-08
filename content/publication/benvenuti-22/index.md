@@ -35,6 +35,8 @@ publication_types:
 - article-journal
 doi: 10.1101/2020.03.26.010017
 links:
+- name: HAL
+  url: https://hal.science/hal-03017089
 - name: bioRxiv
   url: https://www.biorxiv.org/content/10.1101/2020.03.26.010017
 ---

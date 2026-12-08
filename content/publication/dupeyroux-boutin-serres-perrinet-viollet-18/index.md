@@ -31,7 +31,7 @@ projects:
 - doc-2-amu
 publication: '*ISCAS2018, IEEE International Symposium on Circuits and Systems*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1109/ISCAS.2018.8351433
 links:
 - name: URL

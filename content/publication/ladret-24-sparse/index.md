@@ -39,7 +39,7 @@ tags:
 - neuromorphic-computing
 - primary-visual-cortex
 - sparse-coding
-publication: Neuromorphic Computing and Engineering
+publication: '*Neuromorphic Computing and Engineering*'
 publication_types:
 - article-journal
 doi: 10.1088/2634-4386/ad5d0f

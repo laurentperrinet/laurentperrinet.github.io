@@ -30,7 +30,7 @@ tags:
 - sparse-coding
 publication: '*Microtechnologies for the New Millennium 2005*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1117/12.608403
 links:
 - name: URL

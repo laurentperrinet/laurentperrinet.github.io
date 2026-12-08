@@ -49,9 +49,9 @@ links:
 - name: URL
   url: https://www.em-consulte.com/e-tap/1283936/ftafhrsrftfxjyjaaumj
 all_day: false
-summary: 'Les objectifs sont : -- mieux comprendre la fonction de la perception visuelle
-  en explorant certaines limites ; -- mieux comprendre l''importance de l''aspect
-  dynamique de la perception ; -- mieux comprendre le rôle de l''action dans la perception.'
+summary: 'Les objectifs sont : – mieux comprendre la fonction de la perception visuelle
+  en explorant certaines limites ; – mieux comprendre l''importance de l''aspect dynamique
+  de la perception ; – mieux comprendre le rôle de l''action dans la perception.'
 grants:
 - anr-horizontal-v1
 ---

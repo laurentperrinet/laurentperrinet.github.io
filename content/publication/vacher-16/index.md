@@ -42,6 +42,8 @@ publication_types:
 - article-journal
 doi: 10.1162/neco_a_01142
 links:
+- name: HAL
+  url: https://hal.science/hal-01901635
 - name: URL
   url: https://www.mitpressjournals.org/doi/abs/10.1162/neco_a_01142
 - name: arXiv

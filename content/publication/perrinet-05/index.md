@@ -11,7 +11,7 @@ tags:
 - spike
 publication: '*International Conference on Artificial Neural Networks*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1007/11550822_27
 links:
 - name: URL

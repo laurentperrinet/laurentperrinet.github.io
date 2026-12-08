@@ -58,7 +58,7 @@ projects:
 - phd-icn
 publication: '*Curves and Surfaces 2018, Arcachon*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/franciosini-perrinet-18-cs/

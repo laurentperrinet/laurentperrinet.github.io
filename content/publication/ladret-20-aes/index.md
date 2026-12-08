@@ -44,7 +44,7 @@ tags:
 - spiking-neural-networks
 publication: '*Annals of Eye Science*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://aes.amegroups.com/article/view/5214

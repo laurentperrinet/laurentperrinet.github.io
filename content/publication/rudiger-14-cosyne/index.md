@@ -16,7 +16,7 @@ tags:
 - primary-visual-cortex
 publication: '*Proceedings of COSYNE*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://goo.gl/RJpJR4

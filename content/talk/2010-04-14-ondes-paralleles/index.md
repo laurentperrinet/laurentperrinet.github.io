@@ -11,7 +11,7 @@ abstract: 'En perception, les neurones « parlent » tous en même temps par de 
   bit est le quantum d''un algorithme mécanique (thèse de Church-Turing). Une théorie
   tranche par rapport à la précédente, proposée par «von Neumann» : beaucoup d''unités
   sont présentes dans le cerveau. Comparée à la chaı̂ne logique du langage, dans cet
-  algorithme, beaucoup d''autres chan̂es et logiques se mêlent. Comment vont-elles
+  algorithme, beaucoup d''autres chaînes et logiques se mêlent. Comment vont-elles
   « parler » entre elles ? Existe-t-il des algorithmes biologiques ? '
 featured: false
 categories:
@@ -28,8 +28,8 @@ publication: '*intervention autour du vernissage de "Diffraction monochromatique
   spectre audiographique" d''Étienne Rey. *'
 publication_types:
 - inproceedings
-event: intervention autour du vernissage de \"Diffraction monochromatique, spectre
-  audiographique\" d'Étienne Rey.
+event: intervention autour du vernissage de "Diffraction monochromatique, spectre
+  audiographique" d'Étienne Rey.
 event_url: http://ondesparalleles.org/projets/vortex-polychromatique-diffraction/
 location: Aix-enProvence (France)
 links:

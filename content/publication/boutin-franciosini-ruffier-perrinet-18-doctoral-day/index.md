@@ -26,7 +26,7 @@ projects:
 - phd-icn
 publication: '*Doc2AMU Doctoral Day - 2018-11-23*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - doc-2-amu
 - phd-icn

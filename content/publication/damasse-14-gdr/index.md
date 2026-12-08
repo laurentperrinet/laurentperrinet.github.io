@@ -14,7 +14,7 @@ tags:
 - eye-movements
 publication: '*Proceedings of GDR Vision (Lyon, France)*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/damasse-14-gdr

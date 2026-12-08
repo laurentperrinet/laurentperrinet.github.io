@@ -13,7 +13,7 @@ tags:
 - motion-perception
 publication: '*Biologically Inspired Computer Vision*'
 publication_types:
-- inbook
+- chapter
 doi: 10.1002/9783527680863.ch12
 links:
 - name: PDF

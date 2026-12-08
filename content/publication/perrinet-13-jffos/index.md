@@ -35,7 +35,7 @@ projects:
 - codde
 publication: '*The 7th Japanese-French Frontiers of Science Symposium*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/perrinet-13-jffos

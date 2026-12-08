@@ -30,7 +30,7 @@ tags:
 - spatial-covariance-matrices
 - temporal-generalization
 publication: '*The 14th International Winter Conference on Brain-Computer Interface,
-  February 23~25, 2026*'
+  February 23 25, 2026*'
 publication_types:
 - paper-conference
 doi: 10.1109/BCI69045.2026.11435104

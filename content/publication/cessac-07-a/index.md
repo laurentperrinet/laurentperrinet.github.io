@@ -19,7 +19,7 @@ tags:
 publication: '*Topics in Dynamical Neural Networks: From Large Scale Neural Networks
   to Motor Control and Vision*'
 publication_types:
-- inbook
+- chapter
 doi: 10.1140/epjst/e2007-00057-3
 links:
 - name: URL

@@ -12,7 +12,7 @@ tags:
 - primary-visual-cortex
 publication: '*Proceedings of AREADNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - anr-bala-v1
 - brain-scales

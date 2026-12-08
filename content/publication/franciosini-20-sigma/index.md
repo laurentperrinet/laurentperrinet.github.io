@@ -48,14 +48,14 @@ abstract: 'Cells in the primary visual cortex of mammals (V1) have historically 
   a long-debated question on the function and role of the diversity of topographical
   structure in the visual cortex of mammals across species. References: *[1]*  Ko
   Sakai and Shigeru Tanaka. *Spatial pooling in the second-order spatial structure
-  of cortical complex cells*. In: Vision Research 40.7 (2000), pp. 855--871. *[2]*  Rajesh
+  of cortical complex cells*. In: Vision Research 40.7 (2000), pp. 855–871. *[2]*  Rajesh
   PN Rao and Dana H Ballard. *Predictive coding in the visual cortex: a functional
   interpretation of some extra-classical receptive-field effects*. In: Nature neuroscience2.1
   (1999), p. 79. *[3]*  Victor Boutin et al. *Sparse Deep Predictive Coding captures
   contour integration capabilities of the early visual system*. In: arXiv preprint
   arXiv:1902.07651 (2019). *[4]*  Bernt C Skottun et al. *Classifying simple and complex
   cells on the basis of response modulation*. In: Vision research 31.7-8 (1991), pp.
-  1078--1086. *[5]* Jaeson Jang, Min Song, and Se-Bum Paik. *Classification of columnar
+  1078–1086. *[5]* Jaeson Jang, Min Song, and Se-Bum Paik. *Classification of columnar
   and salt-and-pepper organization in mammalian visual cortex*. In: bioRxiv (2019),
   p. 698043'
 featured: false
@@ -75,7 +75,7 @@ projects:
 - phd-icn
 publication: '*SIGMA''2020 (Signal, Image, Geometry, Modelling, Approximation)*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://conferences.cirm-math.fr/2152.html

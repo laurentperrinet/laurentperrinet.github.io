@@ -22,7 +22,7 @@ abstract: 'We describe the theoretical formulation of a learning algorithm in a 
   produces adaptive and efficient representations in V1. 1. Olshausen B, Field DJ:
   Sparse coding with an overcomplete basis set: A strategy employed by V1? Vision
   Res 1997, 37:3311-3325. 2. Perrinet L: Feature detection using spikes: the greedy
-  approach. J Physiol Paris 2004, 98(4--6):530-539. 3. Hebb DO: The organization of
+  approach. J Physiol Paris 2004, 98(4–6):530-539. 3. Hebb DO: The organization of
   behavior. Wiley, New York; 1949.'
 featured: false
 categories:
@@ -34,9 +34,9 @@ tags:
 - primary-visual-cortex
 - sparse-coding
 publication: '*Sixteenth Annual Computational Neuroscience Meeting: CNS*2007, Toronto,
-  Canada. 7--12 July 2007*'
+  Canada. 7–12 July 2007*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1186/1471-2202-8-S2-P206
 links:
 - name: URL

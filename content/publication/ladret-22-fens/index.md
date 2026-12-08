@@ -16,7 +16,7 @@ tags:
 - primary-visual-cortex
 publication: '*Proceedings of the FENS Forum 2022*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

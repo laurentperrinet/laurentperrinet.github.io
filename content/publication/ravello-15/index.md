@@ -18,7 +18,7 @@ projects:
 - motion-clouds
 publication: '*European Retina Meeting 2015*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - anr-trajectory
 - motion-clouds

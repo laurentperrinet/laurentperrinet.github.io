@@ -16,7 +16,7 @@ abstract: 'The response of a biological neuron depends largely on the precise ti
   random heterogeneous delays and in which the weights are learned using Spike-Time
   Dependent Plasticity. The output raster plot displays repeated activations of prototypical
   spiking motifs called Polychronous Groups. Importantly, these motifs seem to be
-  highly relevant in experimental neuroscience. Here, by extending the model of~[3],
+  highly relevant in experimental neuroscience. Here, by extending the model of [3],
   we develop a spiking neural network model for the efficient detection of PGs: By
   defining the generation of the raster plot as a probabilistic combination of PGs,
   we build and train the network in order to optimize the inversion of this generative
@@ -32,7 +32,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of AREADNE*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

@@ -70,7 +70,7 @@ tags:
 - visual-illusions
 publication: '*Proceedings of COSYNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 doi: 10.3389/conf.neuro.06.2009.03.266

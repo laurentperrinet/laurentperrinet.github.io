@@ -34,7 +34,7 @@ tags:
 - neuromorphic-computing
 publication: '*Content-Based Multimedia Indexing (CBMI) 2021*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1109/CBMI50038.2021.9461901
 image:
   focal_point: Smart

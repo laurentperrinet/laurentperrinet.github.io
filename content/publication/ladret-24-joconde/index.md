@@ -12,9 +12,11 @@ projects:
 - tout-public
 publication: '*Cerveau et Psycho*'
 publication_types:
-- article
+- article-journal
 doi: 10.3917/cerpsy.168.0030
 links:
+- name: HAL
+  url: https://hal.science/hal-04842606
 - name: URL
   url: https://www.cerveauetpsycho.fr/sd/neurobiologie/le-mystere-de-la-joconde-elucide-par-les-neurosciences-26605.php
 grants:

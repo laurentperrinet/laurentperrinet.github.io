@@ -24,7 +24,7 @@ abstract: In order to analyze the characteristics of a rich dynamic visual envir
   decoding mechanisms. To further investigate such task-dependant pooling of motion
   information, we measured pattern discrimination performance using these textured
   stimuli. Two noise patterns were presented sequentially for 250 ms on a CRT monitor
-  (1280 × 1024 @ 100 Hz) and covered 47$,^∘$ of visual angle with identical properties
+  (1280 × 1024 @ 100 Hz) and covered 47° of visual angle with identical properties
   (mean SF, bandwidth SF, speed) except for a randomized phase spectrum. A test pattern
   was then presented and subjects were asked to match it with one or the other reference
   stimulus (ABX task). At small bandwidth and optimal mean spatial frequency (0.3
@@ -43,7 +43,7 @@ projects:
 - codde
 publication: '*VSS Conference Abstract*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/11.11.749
 links:
 - name: URL

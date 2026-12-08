@@ -45,7 +45,7 @@ projects:
 publication: '*Front. Neurosci. Conference Abstract: Neural Coding, Decision-Making
   and Integration in Time*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.3389/conf.fnins.2012.86.00016
 links:
 - name: URL

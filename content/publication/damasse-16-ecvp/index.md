@@ -10,9 +10,9 @@ categories:
 - Computational Neuroscience
 tags:
 - eye-movements
-publication: '*Proceedings of ECVP*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/damasse-16-ecvp

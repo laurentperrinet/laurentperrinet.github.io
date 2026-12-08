@@ -39,7 +39,7 @@ tags:
 - spiking-neural-networks
 publication: '*Bernstein Conference 2022*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

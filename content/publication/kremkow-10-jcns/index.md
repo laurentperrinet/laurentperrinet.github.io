@@ -33,6 +33,8 @@ publication_types:
 - article-journal
 doi: 10.1007/s10827-010-0240-9
 links:
+- name: HAL
+  url: https://hal.science/hal-02387915
 - name: URL
   url: https://www.ncbi.nlm.nih.gov/pubmed/20490645
 grants:

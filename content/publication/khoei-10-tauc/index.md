@@ -13,7 +13,7 @@ tags:
 - motion-detection
 publication: '*Proceedings of Tauc*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/khoei-10-tauc/

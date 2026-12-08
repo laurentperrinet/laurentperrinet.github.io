@@ -48,7 +48,7 @@ tags:
 - primary-visual-cortex
 publication: '*Computational and Systems Neuroscience (Cosyne) 2023*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

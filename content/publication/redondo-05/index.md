@@ -46,9 +46,9 @@ tags:
 - primary-visual-cortex
 - retinotopy
 - sparse-coding
-publication: '*Perception*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

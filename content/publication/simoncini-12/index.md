@@ -34,6 +34,8 @@ publication_types:
 - article-journal
 doi: 10.1038/nn.3229
 links:
+- name: HAL
+  url: https://hal.science/hal-02387887
 - name: URL
   url: https://www.nature.com/neuro/journal/vaop/ncurrent/full/nn.3229.html
 grants:

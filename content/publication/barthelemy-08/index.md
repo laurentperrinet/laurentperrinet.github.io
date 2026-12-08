@@ -43,6 +43,8 @@ publication_types:
 - article-journal
 doi: 10.1016/j.visres.2007.10.020
 links:
+- name: HAL
+  url: https://hal.science/hal-02387918
 - name: URL
   url: https://doi.org/10.1016/j.visres.2007.10.020
 grants:

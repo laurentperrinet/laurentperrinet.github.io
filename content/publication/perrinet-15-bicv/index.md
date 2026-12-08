@@ -33,9 +33,11 @@ projects:
 - open-science
 publication: '*Biologically Inspired Computer Vision*'
 publication_types:
-- inbook
+- chapter
 doi: 10.1002/9783527680863.ch14
 links:
+- name: HAL
+  url: https://hal.science/hal-01444362
 - name: Code
   url: https://github.com/bicv/Perrinet2015BICV_sparse
 - name: URL

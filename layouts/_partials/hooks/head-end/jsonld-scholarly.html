@@ -1,0 +1,68 @@
+{{/*
+  ScholarlyArticle JSON-LD for publication pages. It replaces the theme's generic Article,
+  which is switched off for publications in layouts/_partials/jsonld/main.html.
+*/}}
+{{ if and .IsPage (eq .Type "publication") }}
+{{ $page := . }}
+{{ $info := partial "lp/publication-info.html" . }}
+{{ $schemaType := cond (eq $info.type "thesis") "Thesis" "ScholarlyArticle" }}
+{{ $ld := dict
+  "@context" "https://schema.org"
+  "@type" $schemaType
+  "@id" (printf "%s#publication" .Permalink)
+  "headline" .Title
+  "name" .Title
+  "datePublished" (.Date.Format "2006-01-02")
+  "dateModified" (.Lastmod.Format "2006-01-02")
+  "url" .Permalink
+  "mainEntityOfPage" .Permalink
+}}
+{{ with .Params.abstract }}{{ $ld = merge $ld (dict "abstract" (. | plainify | strings.TrimSpace) "description" (. | plainify | strings.TrimSpace)) }}{{ end }}
+
+{{/* Co-authors with a profile on this site get its URL; the site owner points to the homepage Person. */}}
+{{ $superuser := index (first 1 (where (where site.Pages "Section" "authors") "Params.superuser" true)) 0 }}
+{{ $people := slice }}
+{{ range $info.authors }}
+  {{ $person := dict "@type" "Person" "name" . }}
+  {{ with site.GetPage (printf "/authors/%s" (urlize .)) }}
+    {{ if and $superuser (eq .Permalink $superuser.Permalink) }}
+      {{ $person = merge $person (dict "@id" (printf "%s#person" site.Home.Permalink) "url" site.Home.Permalink) }}
+    {{ else if .File }}
+      {{ $person = merge $person (dict "url" .Permalink) }}
+    {{ end }}
+  {{ end }}
+  {{ $people = $people | append $person }}
+{{ end }}
+{{ $ld = merge $ld (dict "author" $people) }}
+
+{{ with $info.venue }}
+  {{ $container := cond (eq $info.type "article-journal") "Periodical" "Book" }}
+  {{ $part := dict "@type" $container "name" . }}
+  {{ with $info.bib.issn }}{{ $part = merge $part (dict "issn" .) }}{{ end }}
+  {{ with $info.bib.isbn }}{{ $part = merge $part (dict "isbn" .) }}{{ end }}
+  {{ $ld = merge $ld (dict "isPartOf" $part) }}
+{{ end }}
+{{ with $info.bib.volume }}{{ $ld = merge $ld (dict "volumeNumber" .) }}{{ end }}
+{{ with $info.bib.number }}{{ $ld = merge $ld (dict "issueNumber" .) }}{{ end }}
+{{ with $info.firstpage }}{{ $ld = merge $ld (dict "pageStart" .) }}{{ end }}
+{{ with $info.lastpage }}{{ $ld = merge $ld (dict "pageEnd" .) }}{{ end }}
+{{ with $info.bib.publisher }}{{ $ld = merge $ld (dict "publisher" (dict "@type" "Organization" "name" .)) }}{{ end }}
+
+{{ with .Params.doi }}
+  {{ $ld = merge $ld (dict
+    "sameAs" (printf "https://doi.org/%s" .)
+    "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" .)
+  ) }}
+{{ end }}
+{{ with $info.pdf }}{{ $ld = merge $ld (dict "encoding" (dict "@type" "MediaObject" "encodingFormat" "application/pdf" "contentUrl" .)) }}{{ end }}
+
+{{ $keywords := slice }}
+{{ range .Params.tags }}{{ $keywords = $keywords | append . }}{{ end }}
+{{ range .Params.categories }}{{ $keywords = $keywords | append . }}{{ end }}
+{{ with $keywords }}{{ $ld = merge $ld (dict "keywords" (delimit . ", ")) }}{{ end }}
+{{ with $info.type }}{{ $ld = merge $ld (dict "genre" .) }}{{ end }}
+{{ with partial "blox-core/functions/get_featured_image.html" $page }}{{ $ld = merge $ld (dict "image" .Permalink) }}{{ end }}
+<script type="application/ld+json">
+{{ $ld | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{ end }}

@@ -18,7 +18,7 @@ tags:
 - motion-perception
 publication: '*Proceedings of the FENS Forum 2006*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

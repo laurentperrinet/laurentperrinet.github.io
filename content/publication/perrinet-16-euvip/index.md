@@ -22,9 +22,11 @@ tags:
 - sparse-coding
 publication: '*2016 6th European Workshop on Visual Information Processing (EUVIP)*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1109/EUVIP.2016.7764592
 links:
+- name: HAL
+  url: https://hal.science/hal-01461404
 - name: Code
   url: https://github.com/bicv/Perrinet16EUVIP
 - name: URL

@@ -28,7 +28,7 @@ tags:
 publication: '*Mathematical image processing meeting (Marseille, France) September
   5, 2007*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets-itn
 ---

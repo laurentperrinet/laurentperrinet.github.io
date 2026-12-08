@@ -13,7 +13,7 @@ tags:
 - spiking-neural-networks
 publication: '*Bernstein Conference 2021*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.12751/nncn.bc2021.p094
 grants:
 - anr-horizontal-v1

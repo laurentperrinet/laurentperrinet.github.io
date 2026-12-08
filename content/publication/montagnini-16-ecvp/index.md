@@ -14,9 +14,9 @@ tags:
 - bayesian-modelling
 - eye-movements
 - motion-perception
-publication: '*Proceedings of ECVP*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/montagnini-16-ecvp

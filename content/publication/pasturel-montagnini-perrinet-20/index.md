@@ -25,8 +25,8 @@ abstract: Humans are able to accurately track a moving object with a combination
   task paradigm in order to address these two questions. In a first session, participants
   observe a target moving horizontally with constant speed from the center either
   to the right or left across trials. The probability of either motion direction changes
-  randomly in time. Participants are asked to estimate \"how much they are confident
-  that the target will move to the right or left in the next trial\" and to adjust
+  randomly in time. Participants are asked to estimate "how much they are confident
+  that the target will move to the right or left in the next trial" and to adjust
   the cursor's position on the screen accordingly. In a second session the participants
   eye movements are recorded during the observation of the same sequence of random*direction
   trials. In parallel, we are developing new automatic routines for the advanced analysis

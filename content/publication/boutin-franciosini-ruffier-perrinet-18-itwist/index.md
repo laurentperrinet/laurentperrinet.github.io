@@ -33,7 +33,7 @@ projects:
 - phd-icn
 publication: '*iTwist, 2018*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/boutin-franciosini-ruffier-perrinet-18-itwist/
@@ -43,7 +43,7 @@ grants:
 - doc-2-amu
 - phd-icn
 ---
-1. accepted submission @ [iTWIST: international Traveling Workshop on Interactions between low-complexity data models and Sensing Techniques](https://sites.google.com/view/itwist18), 21 - 23 November​, 2018
+1. accepted submission @ [iTWIST: international Traveling Workshop on Interactions between low-complexity data models and Sensing Techniques](https://sites.google.com/view/itwist18), 21 - 23 November, 2018
 2. [poster session](https://sites.google.com/view/itwist18/program#h.p_9OOcrreKb--s) scheduled on Thursday, November 22th, from 10h30 till 12h00.
 3. CIRM, Marseille, France. <span id="line-10" class="anchor"></span>
 4. get the [full proceedings](https://arxiv.org/html/1812.00648)

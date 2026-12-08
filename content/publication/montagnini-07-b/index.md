@@ -40,7 +40,7 @@ tags:
 - motion-perception
 publication: '*Journal of Vision*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://jov.arvojournals.org/article.aspx?articleid=2134393

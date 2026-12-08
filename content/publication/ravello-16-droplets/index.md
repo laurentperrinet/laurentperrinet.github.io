@@ -17,9 +17,11 @@ tags:
 projects:
 - motion-clouds
 publication_types:
-- preprint
+- manuscript
 doi: 10.5281/zenodo.5823016
 links:
+- name: HAL
+  url: https://hal.science/hal-03468504
 - name: Code
   url: https://github.com/laurentperrinet/2016_DropLets
 - name: URL

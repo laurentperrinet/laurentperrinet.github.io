@@ -15,9 +15,9 @@ tags:
 - motion-detection
 projects:
 - pace-itn
-publication: '*Proceedings of ECVP*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: PDF
   url: https://www.ecvp.org/2017/assets/ecvp2017_programme_web_2408.pdf

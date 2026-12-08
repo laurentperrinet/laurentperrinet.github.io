@@ -11,5 +11,5 @@ tags:
 - sparse-coding
 publication: '*Actes de Neurosciences et Sciences de l''Ingenieur, L''Agelonde,*'
 publication_types:
-- inproceedings
+- paper-conference
 ---

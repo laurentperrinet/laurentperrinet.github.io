@@ -27,7 +27,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of NeuroComp*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 doi: 10.1016/j.jphysparis.2009.11.004

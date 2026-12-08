@@ -27,6 +27,8 @@ image:
   preview_only: false
 doi: 10.1007/s00422-023-00974-9
 links:
+- name: HAL
+  url: https://hal.science/hal-04209459
 - name: Preprint
   url: https://www.researchsquare.com/article/rs-2120721
 ---

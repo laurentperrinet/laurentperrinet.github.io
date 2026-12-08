@@ -54,6 +54,8 @@ doi: 10.1167/jov.20.8.22
 links:
 - name: PDF
   url: https://doi.org/10.1101/725879
+- name: HAL
+  url: https://hal.science/hal-02947410
 - name: Code
   url: https://github.com/laurentperrinet/WhereIsMyMNIST
 - name: URL

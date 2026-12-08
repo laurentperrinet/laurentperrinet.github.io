@@ -8,8 +8,8 @@ publication_types:
 - paper-conference
 publication: '*First Scientific Meeting of the Réseau Thématique en Neurosciences
   Computationnelles (RT NeuroComp).*'
-abstract: 'Working memory --- the ability to store and recall precise temporal patterns
-  --- remains an open challenge for spiking neural networks (SNNs). We propose a recurrent
+abstract: 'Working memory — the ability to store and recall precise temporal patterns
+  — remains an open challenge for spiking neural networks (SNNs). We propose a recurrent
   SNN in which each synapse is equipped with heterogeneous delays parameterised as
   a weight tensor and trained end-to-end with surrogate-gradient backpropagation through
   time. Each stored pattern is represented as a sequential chain of overlapping Spiking

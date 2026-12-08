@@ -32,7 +32,7 @@ projects:
 - phd-icn
 publication: '*GdR Robotics - 2019-06-05*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - doc-2-amu
 - mesocentre

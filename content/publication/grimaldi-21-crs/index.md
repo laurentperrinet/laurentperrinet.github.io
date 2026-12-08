@@ -37,7 +37,7 @@ tags:
 - spiking-neural-networks
 publication: '*Champalimaud Research Symposium (CRS21)*'
 publication_types:
-- inproceedings
+- paper-conference
 url_video: https://www.youtube.com/watch?v=aIt5OAleMR8
 image:
   focal_point: Smart

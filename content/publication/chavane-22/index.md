@@ -16,7 +16,7 @@ abstract: 'Horizontal connections in the primary visual cortex of carnivores, un
   and bias mostly observed at short-range scale, are highly variable on a neuron-to-neuron
   level and depend on the origin of the presynaptic neuron. Despite the wide availability
   of published data, the accepted model of visual processing has never been revised.
-  Here,~we review three lines of independent evidence supporting a much-needed revision
+  Here, we review three lines of independent evidence supporting a much-needed revision
   of the like-to-like connectivity rule, ranging from anatomy to population functional
   measures, computational models and to theoretical approaches. We advocate an alternative,
   distance-dependent connectivity rule that is consistent with new structural and
@@ -44,6 +44,8 @@ publication_types:
 - article-journal
 doi: 10.1007/s00429-022-02455-4
 links:
+- name: HAL
+  url: https://hal.science/hal-03572602
 - name: URL
   url: https://doi.org/10.1007/s00429-022-02455-4
 grants:

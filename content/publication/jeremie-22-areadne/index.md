@@ -43,7 +43,7 @@ tags:
 - visual-search
 publication: '*Proceedings of AREADNE*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

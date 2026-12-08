@@ -46,7 +46,7 @@ links:
 - name: URL
   url: https://2025.ccneuro.org/poster/?id=GXMCOQjF19
 - name: HAL
-  url: https://hal.science/view/index/docid/5295299
+  url: https://hal.science/hal-05295299
 - name: Abstract
   url: https://2025.ccneuro.org/abstract_pdf/Jeremie_2025_Unravelling_relationship_location_categorisation_improves_convolutional.pdf
 - name: URL

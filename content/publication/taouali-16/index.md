@@ -14,7 +14,7 @@ abstract: 'The repeated presentation of an identical visual stimulus in the rece
   trial-to-trial variability. For a Poisson process, the variance of the spike count
   is constrained to be equal to the mean, irrespective of the duration of measurements.
   Numerous studies have shown that this relationship does not generally hold. Specifically,
-  a majority of electrophysiological recordings show an \" over-dispersion \" effect:
+  a majority of electrophysiological recordings show an " over-dispersion " effect:
   Responses that exhibit more inter-trial variability than expected from a Poisson
   process alone. A model that is particularly well suited to quantify over-dispersion
   is the Negative-Binomial distribution model. This model is well-studied and widely

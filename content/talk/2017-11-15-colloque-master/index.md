@@ -13,7 +13,7 @@ categories:
 - NeuroAI & Machine Learning
 publication: '*Colloque : "CODAGES ET REPRESENTATIONS", MASTER DE NEUROSCIENCES 2ème
   année*'
-event: 'Colloque : \"CODAGES ET REPRESENTATIONS\", MASTER DE NEUROSCIENCES 2ème année;
+event: 'Colloque : "CODAGES ET REPRESENTATIONS", MASTER DE NEUROSCIENCES 2ème année;
   Comité d''organisation: Francesca SARGOLINI, Christian Bénar, Paolo GUBELLINI, Christian
   GESTREAU'
 location: Aix-Marseille Université, Campus Saint-Charles, Salle des voûtes

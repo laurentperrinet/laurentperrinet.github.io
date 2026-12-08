@@ -1,0 +1,18 @@
+// Section and search titles are h2 (one h1 per page for search engines),
+// but keep the theme's h1 look (wowchemy/_base.scss, widgets/_base.scss, layouts/_search.scss).
+h2.lp-h1 {
+  font-size: 2.25rem;
+}
+
+.section-heading h2.lp-h1 {
+  margin: 0 0 10px;
+}
+
+.search-header h2.lp-h1 {
+  margin: 0;
+  line-height: 1;
+}
+
+.home-section.light h2.lp-h1 {
+  color: #000;
+}

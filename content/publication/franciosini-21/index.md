@@ -38,6 +38,8 @@ publication_types:
 - article-journal
 doi: 10.1371/journal.pcbi.1010270
 links:
+- name: HAL
+  url: https://hal.science/hal-03352551
 - name: URL
   url: https://laurentperrinet.github.io/publication/franciosini-21
 - name: bioRxiv

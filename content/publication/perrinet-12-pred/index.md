@@ -36,6 +36,8 @@ publication_types:
 links:
 - name: PDF
   url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3472550/
+- name: HAL
+  url: https://hal.science/hal-00726856
 - name: arXiv
   url: https://arxiv.org/abs/1208.6471
 doi: 10.1162/NECO_a_00332

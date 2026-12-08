@@ -12,7 +12,7 @@ tags:
 - primary-visual-cortex
 publication: '*6th Workshop of the Computational Neuroscience Network in Marseille*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - anr-bala-v1
 - brain-scales

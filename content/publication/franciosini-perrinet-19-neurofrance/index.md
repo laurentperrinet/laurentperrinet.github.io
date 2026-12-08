@@ -51,7 +51,7 @@ projects:
 publication: '*NeuroFrance 2019, International Conference from the Société des Neurosciences,
   Marseille, France*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://www.professionalabstracts.com/nf2019/iplanner/#/presentation/790

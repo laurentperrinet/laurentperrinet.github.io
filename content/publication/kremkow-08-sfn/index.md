@@ -53,8 +53,11 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of the Society for Neuroscience conference*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
+links:
+- name: HAL
+  url: https://hal.science/hal-00381853
 ---
 * see this subsequent paper in the [Journal of Computational Neuroscience]({{< ref "/publication/kremkow-10-jcns/index.md" >}})

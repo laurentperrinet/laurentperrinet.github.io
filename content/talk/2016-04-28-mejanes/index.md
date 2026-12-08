@@ -26,7 +26,7 @@ projects:
 publication: '**'
 publication_types:
 - inproceedings
-event: Cycle de conférences \"Tous connectés\", Bibliothèque de Méjanes
+event: Cycle de conférences "Tous connectés", Bibliothèque de Méjanes
 location: Marseille, France
 links:
 - name: URL

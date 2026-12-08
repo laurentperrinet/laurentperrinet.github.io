@@ -44,6 +44,7 @@ links:
   url: https://onlinelibrary.wiley.com/book/10.1002/9783527680863
 grants:
 - brain-scales
+publication: '*Wiley-VCH Verlag GmbH and Co. KGaA*'
 ---
 {{< figure src="header.jpg" title="Biologically Inspired Computer vision" alt="Biologically Inspired Computer vision" >}}
 # Biologically Inspired Computer Vision

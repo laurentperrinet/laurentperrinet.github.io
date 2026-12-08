@@ -50,6 +50,8 @@ image:
   focal_point: Smart
   preview_only: false
 links:
+- name: HAL
+  url: https://hal.science/hal-04108261
 - name: Code
   url: https://github.com/SpikeAI/2022-09_UltraFastCat
 - name: arXiv

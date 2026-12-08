@@ -15,9 +15,9 @@ tags:
 - motion-detection
 projects:
 - pace-itn
-publication: '*Proceedings of ECVP*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/mansour-16-ecvp

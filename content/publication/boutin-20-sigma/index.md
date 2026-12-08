@@ -19,7 +19,7 @@ abstract: Both neurophysiological and psychophysical experiments have pointed ou
   internal recurrent processing within each layer, and the PC component describes
   the interactions between layers using feedforward and feedback connections. Here,
   we train a 2-layered SDPC on two different databases of images, and we interpret
-  it as a model of the early visual system (V1~&~V2). We first demonstrate that once
+  it as a model of the early visual system (V1 & V2). We first demonstrate that once
   the training has converged, SDPC exhibits oriented and localized receptive fields
   in V1 and more complex features in V2. Second, we analyze the effects of feedback
   on the neural organization beyond the classical receptive field of V1 neurons using
@@ -47,7 +47,7 @@ projects:
 - phd-icn
 publication: '*SIGMA''2020 (Signal, Image, Geometry, Modelling, Approximation)*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://conferences.cirm-math.fr/2152.html

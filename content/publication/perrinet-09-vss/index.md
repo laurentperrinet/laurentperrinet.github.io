@@ -39,7 +39,7 @@ tags:
 - primary-visual-cortex
 publication: '*Vision Science Society*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 doi: 10.1167/9.8.745

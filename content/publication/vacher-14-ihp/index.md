@@ -16,6 +16,6 @@ tags:
 - motion-perception
 publication: '*IHP workshop*'
 publication_types:
-- inproceedings
+- paper-conference
 ---
 * See a followup in {{< cite page="/publication/vacher-16" view="4" >}}

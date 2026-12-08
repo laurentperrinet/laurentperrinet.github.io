@@ -7,8 +7,8 @@ publishDate: '2026-09-10T10:34:21.101112Z'
 publication_types:
 - paper-conference
 publication: '*Seminar at INT*'
-abstract: 'Modelling working memory ---the ability to store and recall precise temporal
-  patterns--- remains an open challenge in computational neuroscience. While recent
+abstract: 'Modelling working memory —the ability to store and recall precise temporal
+  patterns— remains an open challenge in computational neuroscience. While recent
   advances evolved from Long Short-Term Memory networks to transformer architectures,
   which excel at linking long-range associations, these models deviate from biological
   plausibility: they are massive and energy-intensive. I will present our recent work

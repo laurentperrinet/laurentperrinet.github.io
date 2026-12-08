@@ -34,7 +34,7 @@ projects:
 - codde
 publication: '*VSS Conference Abstract*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/12.9.1014
 links:
 - name: URL

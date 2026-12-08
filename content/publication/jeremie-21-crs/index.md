@@ -15,7 +15,7 @@ tags:
 - psychophysics
 publication: '*Champalimaud Research Symposium (CRS21)*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

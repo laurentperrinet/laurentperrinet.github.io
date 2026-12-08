@@ -29,9 +29,9 @@ categories:
 tags:
 - bayesian-modelling
 - motion-perception
-publication: '*Perception 36 ECVP Abstract Supplement*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://jov.arvojournals.org/article.aspx?articleid=2134393

@@ -12,7 +12,7 @@ tags:
 - visual-cortex
 publication: '*Proceedings of the FENS Forum 2008*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

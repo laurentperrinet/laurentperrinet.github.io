@@ -23,6 +23,8 @@ image:
   focal_point: Smart
   preview_only: false
 links:
+- name: HAL
+  url: https://hal.science/hal-04227569
 - name: URL
   url: https://laurentperrinet.github.io/publication/rentzeperis-23
 grants:

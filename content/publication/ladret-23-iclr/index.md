@@ -32,7 +32,7 @@ tags:
 - spiking-neural-networks
 publication: '*ICLR 2023 SNN Workshop*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

@@ -17,9 +17,11 @@ tags:
 - smooth-pursuit-eye-movement
 publication: '*Proceedings of VSS*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/16.12.1356
 links:
+- name: HAL
+  url: https://hal.science/hal-02531164
 - name: URL
   url: https://jov.arvojournals.org/article.aspx?doi=10.1167/16.12.1356
 grants:

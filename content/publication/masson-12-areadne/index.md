@@ -32,7 +32,7 @@ tags:
 - predictive-coding
 publication: '*Proceedings of AREADNE*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/masson-12-areadne

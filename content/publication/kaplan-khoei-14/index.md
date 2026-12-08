@@ -42,7 +42,7 @@ tags:
 publication: '*IEEE International Joint Conference on Neural Networks (IJCNN) 2014
   Beijing, China*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1109/IJCNN.2014.6889847
 links:
 - name: URL

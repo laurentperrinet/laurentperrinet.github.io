@@ -13,9 +13,9 @@ categories:
 tags:
 - bayesian-modeling
 - motion-detection
-publication: '*Perception*'
+publication: '*European Conference on Visual Perception*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/khoei-11-ecvp/

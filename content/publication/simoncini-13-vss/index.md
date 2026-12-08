@@ -34,7 +34,7 @@ tags:
 - motion-perception
 publication: '*VSS Conference Abstract*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - brain-scales
 - codde

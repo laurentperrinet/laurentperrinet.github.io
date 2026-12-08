@@ -38,6 +38,8 @@ publication_types:
 - article-journal
 doi: 10.1007/s00422-014-0620-8
 links:
+- name: HAL
+  url: https://hal.science/hal-01382350
 - name: URL
   url: https://link.springer.com/article/10.1007%2Fs00422-014-0620-8
 - name: arXiv

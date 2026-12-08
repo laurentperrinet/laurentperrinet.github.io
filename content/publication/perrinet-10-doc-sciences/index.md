@@ -13,6 +13,8 @@ publication: '*DocSciences*'
 publication_types:
 - article-journal
 links:
+- name: HAL
+  url: https://hal.science/hal-01350193
 - name: URL
   url: https://interstices.info/qui-creera-le-premier-ordinateur-intelligent/
 ---

@@ -14,5 +14,5 @@ tags:
 - temporal-coding
 publication: '*Proceedings of DYNN*'
 publication_types:
-- inproceedings
+- paper-conference
 ---

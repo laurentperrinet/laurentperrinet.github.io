@@ -36,7 +36,7 @@ tags:
 - retinotopy
 publication: '*IJCNN 2022 : International Joint Conference on Neural Networks*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.36227/techrxiv.16550391
 image:
   focal_point: Smart

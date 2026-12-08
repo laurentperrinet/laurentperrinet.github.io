@@ -47,6 +47,8 @@ publication_types:
 - article-journal
 doi: 10.1016/j.jphysparis.2013.08.001
 links:
+- name: HAL
+  url: https://hal.science/hal-02387884
 - name: URL
   url: https://laurentperrinet.github.io/publication/khoei-13-jpp/
 grants:

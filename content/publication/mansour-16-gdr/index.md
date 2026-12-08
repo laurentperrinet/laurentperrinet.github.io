@@ -17,7 +17,7 @@ projects:
 - pace-itn
 publication: '*GDR Vision, Toulouse, Nov 3rd, 2016*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/mansour-16-gdr

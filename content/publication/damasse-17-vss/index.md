@@ -13,7 +13,7 @@ tags:
 - eye-movements
 publication: '*Proceedings of Vision Sciences Society Annual Meeting*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/17.10.273
 links:
 - name: URL

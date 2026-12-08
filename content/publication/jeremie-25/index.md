@@ -25,6 +25,8 @@ publication_types:
 - article-journal
 doi: 10.3390/vision10020017
 links:
+- name: HAL
+  url: https://hal.science/hal-05442365
 - name: URL
   url: https://www.mdpi.com/2411-5150/10/2/17
 - name: arXiv

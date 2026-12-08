@@ -20,7 +20,7 @@ projects:
 - phd-icn
 publication: '*Proceedings of the Society for Neuroscience conference*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/boutin-franciosini-ruffier-perrinet-19-sfn/

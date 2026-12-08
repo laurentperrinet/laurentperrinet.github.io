@@ -14,7 +14,7 @@ tags:
 - motion-perception
 publication: '*Proceedings of COSYNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 doi: 10.1016/j.jphysparis.2007.10.011

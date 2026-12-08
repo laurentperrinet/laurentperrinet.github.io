@@ -1,0 +1,65 @@
+{{/*
+  Build a schema.org Person dict from an author profile page (content/authors/<slug>/_index.md).
+  The superuser gets a stable "@id" anchored on the homepage, so that the Person on the
+  homepage, on the author page and in each ScholarlyArticle is recognised as one entity.
+  Input: the author page. Output: dict (via return).
+*/}}
+{{ $p := . }}
+{{ $ld := dict "@context" "https://schema.org" "@type" "Person" "name" $p.Title }}
+{{ if $p.Params.superuser }}
+  {{ $ld = merge $ld (dict "@id" (printf "%s#person" site.Home.Permalink) "url" site.Home.Permalink "mainEntityOfPage" $p.Permalink) }}
+{{ else }}
+  {{ $ld = merge $ld (dict "url" $p.Permalink) }}
+{{ end }}
+{{ with $p.Params.bio }}{{ $ld = merge $ld (dict "description" (. | plainify | strings.TrimSpace)) }}{{ end }}
+{{ with $p.Params.role }}{{ $ld = merge $ld (dict "jobTitle" .) }}{{ end }}
+{{ with $p.Params.interests }}{{ $ld = merge $ld (dict "knowsAbout" .) }}{{ end }}
+
+{{/* The profile lists some organisations twice (website URL and ROR identifier): merge them by name. */}}
+{{ with $p.Params.organizations }}
+  {{ $byName := dict }}
+  {{ range . }}
+    {{ with .title }}
+      {{ $org := index $byName . | default (dict "@type" "Organization" "name" .) }}
+      {{ $byName = merge $byName (dict . $org) }}
+    {{ end }}
+  {{ end }}
+  {{ range . }}
+    {{ if and .title .url }}
+      {{ $org := index $byName .title }}
+      {{ if hasPrefix .url "https://ror.org/" }}
+        {{ $org = merge $org (dict "identifier" .url) }}
+      {{ else }}
+        {{ $org = merge $org (dict "url" .url) }}
+      {{ end }}
+      {{ $byName = merge $byName (dict .title $org) }}
+    {{ end }}
+  {{ end }}
+  {{ $orgs := slice }}
+  {{ range $name, $org := $byName }}{{ $orgs = $orgs | append $org }}{{ end }}
+  {{ with $orgs }}{{ $ld = merge $ld (dict "affiliation" .) }}{{ end }}
+{{ end }}
+
+{{ with $p.Params.education.courses }}
+  {{ $schools := slice }}
+  {{ range . }}{{ with .institution }}{{ $schools = $schools | append (dict "@type" "EducationalOrganization" "name" .) }}{{ end }}{{ end }}
+  {{ with $schools }}{{ $ld = merge $ld (dict "alumniOf" .) }}{{ end }}
+{{ end }}
+
+{{ $sameAs := slice }}
+{{ range $p.Params.social }}
+  {{ $link := .link | default "" }}
+  {{ if hasPrefix $link "http" }}
+    {{ $sameAs = $sameAs | append $link }}
+    {{ if findRE `(?i)^https?://(www\.)?orcid\.org/` $link }}
+      {{ $ld = merge $ld (dict "identifier" $link) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with $sameAs }}{{ $ld = merge $ld (dict "sameAs" .) }}{{ end }}
+
+{{ with $p.Resources.GetMatch "avatar*" }}
+  {{ $ld = merge $ld (dict "image" (.Fill "270x270 Center").Permalink) }}
+{{ end }}
+
+{{ return $ld }}

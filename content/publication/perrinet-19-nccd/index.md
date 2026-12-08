@@ -11,7 +11,7 @@ abstract: 'When objects are in motion, the local orientation of their contours a
   the direction of motion are two essential components of visual information which
   are processed in parallel in the early visual areas. Generally, to probe a neuron''s
   response property to moving stimuli, bars or gratings are drifted across neuron''s
-  receptive field at various angles. The resulting tuning curve will reflect the \"confound\"
+  receptive field at various angles. The resulting tuning curve will reflect the "confound"
   selectivity to both the orientation and direction of motion orthogonal to the orientation.
   Focusing on the primary visual cortex of the macaque monkey (V1), we challenged
   different models for the joint representation of orientation and direction within
@@ -34,11 +34,11 @@ abstract: 'When objects are in motion, the local orientation of their contours a
   decoded in V1. This is a signature of a dynamic solution to the aperture problem
   in area V1, similarly to what was already found in area MT [3].  [1] M. Jazayeri
   and J.A. Movshon. Optimal representation of sensory information by neural populations.
-  Nature Neuroscience, 9(5):690--696, 2006. [2] W. Taouali, G. Benvenuti, P. Wallisch,
+  Nature Neuroscience, 9(5):690–696, 2006. [2] W. Taouali, G. Benvenuti, P. Wallisch,
   F. Chavane, L. Perrinet. Testing the Odds of Inherent versus Observed Over-dispersion
   in Neural Spike Counts. Journal of Neurophysiology, 2015. [3] C. Pack, R. Born.
   Temporal dynamics of a neural solution to the aperture problem in visual area MT
-  of macaque brain. Nature, 409(6823), 1040--1042. 2001.'
+  of macaque brain. Nature, 409(6823), 1040–1042. 2001.'
 featured: false
 categories:
 - Biological Neuroscience
@@ -49,7 +49,7 @@ tags:
 - primary-visual-cortex
 publication: '*Proceedings of NCCD, Capbreton*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/perrinet-19-nccd

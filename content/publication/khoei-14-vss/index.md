@@ -42,7 +42,7 @@ tags:
 - visual-illusions
 publication: '*Journal of Vision*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/14.10.471
 links:
 - name: URL

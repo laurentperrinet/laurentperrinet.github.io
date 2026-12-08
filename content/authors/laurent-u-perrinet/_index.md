@@ -4,8 +4,9 @@ authors:
 - laurent-u-perrinet
 superuser: true
 role: Researcher in Computational Neuroscience
-bio: My research interests include Machine Learning and computational neuroscience
-  applied to Vision.
+bio: Computational neuroscientist (CNRS research director) at the Institut de Neurosciences
+  de la Timone in Marseille, working on predictive processing in vision, spiking neural
+  networks and neuromorphic computing.
 organizations:
 - title: Institut de Neurosciences de la Timone
   url: https://www.int.univ-amu.fr/
@@ -43,6 +44,33 @@ social:
 - icon: orcid
   icon_pack: ai
   link: https://orcid.org/0000-0002-9536-010X
+- icon: google-scholar
+  icon_pack: ai
+  link: https://scholar.google.com/citations?user=TVyUV38AAAAJ
+- icon: hal
+  icon_pack: ai
+  link: https://cv.hal.science/laurent-perrinet
+- icon: id-card
+  icon_pack: fas
+  link: https://www.idref.fr/074493701
+- icon: building-columns
+  icon_pack: fas
+  link: https://www.int.univ-amu.fr/en/member/perrinet.l
+- icon: wikipedia-w
+  icon_pack: fab
+  link: https://www.wikidata.org/wiki/Q41044602
+- icon: researcherid
+  icon_pack: ai
+  link: https://www.webofscience.com/wos/author/record/1215734
+- icon: tree
+  icon_pack: fas
+  link: https://neurotree.org/neurotree/peopleinfo.php?pid=18540
+- icon: github
+  icon_pack: fab
+  link: https://github.com/laurentperrinet
+- icon: linkedin
+  icon_pack: fab
+  link: https://www.linkedin.com/in/laurent-perrinet-1857b9/
 email: laurent.perrinet@univ-amu.fr
 user_groups:
 - Researcher

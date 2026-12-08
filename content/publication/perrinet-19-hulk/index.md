@@ -44,6 +44,8 @@ publication_types:
 - article-journal
 doi: 10.3390/vision3030047
 links:
+- name: HAL
+  url: https://hal.science/hal-02296037
 - name: Code
   url: https://github.com/SpikeAI/HULK
 - name: URL

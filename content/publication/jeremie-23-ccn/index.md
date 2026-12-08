@@ -21,9 +21,9 @@ tags:
 - retinotopy
 - ultra-fast-categorization
 - visual-search
-publication: '*In preparation*'
+publication: '*Computational Cognitive Neuroscience Society Meeting (CCN) 2023*'
 publication_types:
-- inproceedings
+- paper-conference
 image:
   focal_point: Smart
   preview_only: false

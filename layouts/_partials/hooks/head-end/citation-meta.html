@@ -1,0 +1,28 @@
+{{/*
+  Highwire Press `citation_*` tags, read by Google Scholar, Zotero and most reference managers.
+  See https://scholar.google.com/intl/en/scholar/inclusion.html#indexing
+*/}}
+{{ if and .IsPage (eq .Type "publication") }}
+{{ $info := partial "lp/publication-info.html" . }}
+<meta name="citation_title" content="{{ .Title }}" />
+{{ range $info.authors }}<meta name="citation_author" content="{{ . }}" />
+{{ end -}}
+<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}" />
+{{ with $info.venue }}
+  {{ if eq $info.type "article-journal" }}<meta name="citation_journal_title" content="{{ . }}" />
+  {{ else if in (slice "inproceedings" "paper-conference") $info.type }}<meta name="citation_conference_title" content="{{ . }}" />
+  {{ else if in (slice "inbook" "chapter" "incollection") $info.type }}<meta name="citation_inbook_title" content="{{ . }}" />
+  {{ end }}
+{{ end }}
+{{ if eq $info.type "thesis" }}{{ with $info.bib.school | default $info.bib.institution | default $info.venue }}<meta name="citation_dissertation_institution" content="{{ . }}" />{{ end }}{{ end }}
+{{ with $info.bib.volume }}<meta name="citation_volume" content="{{ . }}" />{{ end }}
+{{ with $info.bib.number }}<meta name="citation_issue" content="{{ . }}" />{{ end }}
+{{ with $info.firstpage }}<meta name="citation_firstpage" content="{{ . }}" />{{ end }}
+{{ with $info.lastpage }}<meta name="citation_lastpage" content="{{ . }}" />{{ end }}
+{{ with $info.bib.publisher }}<meta name="citation_publisher" content="{{ . }}" />{{ end }}
+{{ with $info.bib.issn }}<meta name="citation_issn" content="{{ . }}" />{{ end }}
+{{ with $info.bib.isbn }}<meta name="citation_isbn" content="{{ . }}" />{{ end }}
+{{ with .Params.doi }}<meta name="citation_doi" content="{{ . }}" />{{ end }}
+{{ with $info.pdf }}<meta name="citation_pdf_url" content="{{ . }}" />{{ end }}
+<meta name="citation_abstract_html_url" content="{{ .Permalink }}" />
+{{ end }}

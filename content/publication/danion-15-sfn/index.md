@@ -15,7 +15,7 @@ tags:
 - bayesian-modeling
 publication: '*Proceedings of the Society for Neuroscience conference*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://laurentperrinet.github.io/publication/danion-15-sfn

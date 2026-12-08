@@ -10,7 +10,7 @@ abstract: Oriented edges in images of natural scenes tend to be aligned in colli
   or co-circular arrangements, with lines and smooth curves more common than other
   possible arrangements of edges (Geisler et al., Vis Res 41:711-24, 2001). The visual
   system appears to take advantage of this prior information, and human contour detection
-  and grouping performance is well predicted by such an \"association field\" (Field
+  and grouping performance is well predicted by such an "association field" (Field
   et al., Vis Res 33:173-93, 1993). One possible candidate substrate for implementing
   an association field in mammals is the set of long-range lateral connections between
   neurons in the primary visual cortex (V1), which could act to facilitate detection

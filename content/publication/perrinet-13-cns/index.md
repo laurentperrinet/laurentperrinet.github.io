@@ -35,7 +35,7 @@ projects:
 - codde
 publication: '*Annual Computational Neuroscience Meeting: CNS 2013, Paris*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1186/1471-2202-14-s1-p133
 links:
 - name: URL

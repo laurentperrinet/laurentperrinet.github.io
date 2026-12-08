@@ -31,7 +31,7 @@ tags:
 - neuromorphic-computing
 publication: '*International Conference on Computer Vision 2023 (ICCV2023)*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1109/ICCV51070.2023.02162
 image:
   focal_point: Smart
@@ -41,6 +41,8 @@ links:
   url: https://openaccess.thecvf.com/content/ICCV2023/html/Nunes_Time-to-Contact_Map_by_Joint_Estimation_of_Up-to-Scale_Inverse_Depth_and_ICCV_2023_paper.html
 - name: PDF
   url: https://openaccess.thecvf.com/content/ICCV2023/supplemental/Nunes_Time-to-Contact_Map_by_ICCV_2023_supplemental.pdf
+- name: HAL
+  url: https://hal.science/hal-04230502
 - name: Code
   url: https://github.com/neuromorphic-paris/ETTCM
 - name: URL

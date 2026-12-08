@@ -31,7 +31,7 @@ projects:
 - pace-itn
 publication: '*GDR Vision, Paris, 2018*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: PDF
   url: https://github.com/laurentperrinet/Perrinet18gdr/raw/master/Perrinet18gdr.pdf

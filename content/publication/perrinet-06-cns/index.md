@@ -28,7 +28,7 @@ tags:
 - sparse-coding
 publication: '*Fifteenth Annual Computational Neuroscience Meeting: CNS*2006*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: Code
   url: https://github.com/bicv/SparseHebbianLearning

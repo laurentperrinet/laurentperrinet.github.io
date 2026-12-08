@@ -18,7 +18,7 @@ projects:
 - phd-icn
 publication: '*Annual Computational Neuroscience Meeting: CNS*2019, Barcelona*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://www.cnsorg.org/cns-2019-poster-presentation-guide

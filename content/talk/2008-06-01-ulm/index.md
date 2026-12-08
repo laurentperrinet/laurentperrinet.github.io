@@ -30,14 +30,14 @@ abstract: 'The machinery behind the visual perception of motion and the subseque
   as the effect of a recurrent integration of information in the velocity map.  F.
   Barthelemy, L. U. Perrinet, E. Castet, and G. S. Masson. Dynamics of distributed
   1D and 2D motion representations for short-latency ocular following. Vision Research,
-  48(4):501--22, feb 2007. doi: 10.1016/j.visres.2007.10.020.  F. V. Barthelemy, I.
+  48(4):501–22, feb 2007. doi: 10.1016/j.visres.2007.10.020.  F. V. Barthelemy, I.
   Vanzetta, and G. S. Masson. Behavioral receptive field for ocular following in humans:
   Dynamics of spatial summation and center-surround interactions. Journal of Neurophysiology,
-  (95):3712--26, Mar 2006. doi: 10.1152/jn.00112.2006.  L. U. Perrinet and G. S. Masson.
+  (95):3712–26, Mar 2006. doi: 10.1152/jn.00112.2006.  L. U. Perrinet and G. S. Masson.
   Modeling spatial integration in the ocular following response using a probabilistic
   framework. Journal of Physiology (Paris), 2007. doi: 10.1016/j.jphysparis.2007.10.011.  Y.
   Weiss, E. P. Simoncelli, and E. H. Adelson. Motion illusions as optimal percepts.
-  Nature Neuroscience, 5(6):598--604, Jun 2002. doi: 10.1038/nn858.'
+  Nature Neuroscience, 5(6):598–604, Jun 2002. doi: 10.1038/nn858.'
 featured: false
 categories:
 - Behavioural Neuroscience

@@ -12,7 +12,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of COSYNE*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - facets
 ---

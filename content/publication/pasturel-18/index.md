@@ -13,8 +13,8 @@ abstract: Humans are able to accurately track a moving object with a combination
   way. In addition, whether and how the information processing underlying the buildup  of  aSPEM  is  linked  to  an  explicit  estimate  of  probabilities  is  unknown.  We  developed  a  new  paired*
   task  paradigm  in  order  to  address  these  two  questions.  In  a  first  session,  participants  observe  a  target  moving  horizontally  with  constant  speed  from  the  center  either  to  the  right  or  left  across  trials.
   The probability of either motion direction changes randomly in time. Participants
-  are asked to  estimate \"how much they are confident that the target will move to
-  the right or left in the next trial\"  and to adjust the cursor's position on the
+  are asked to  estimate "how much they are confident that the target will move to
+  the right or left in the next trial"  and to adjust the cursor's position on the
   screen accordingly. In a second session the participants eye  movements are recorded
   during the observation of the same sequence of random direction trials. In  parallel,  we  are  developing  new  automatic  routines  for  the  advanced  analysis  of  oculomotor  traces.  In  order  to  extract  the  relevant  parameters  of  the  oculomotor  responses  (latency,  gain,  initial  acceleration,  catch*up  saccades),  we  developed  new  tools  based  on  best*fitting  procedure  of  predefined
   patterns (i.e. the typical smooth pursuit velocity profile).
@@ -30,7 +30,7 @@ tags:
 projects:
 - pace-itn
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: PDF
   url: https://github.com/chloepasturel/AnticipatorySPEM/raw/master/2018-06-05_Poster_Workshop_Grenoble/Pasturel_etal2018grenoble.pdf

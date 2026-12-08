@@ -47,7 +47,7 @@ tags:
 - spiking-neural-networks
 publication: '*Proceedings of the Society for Neuroscience conference*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: URL
   url: https://www.abstractsonline.com/pp8/#!/7883/presentation/65859

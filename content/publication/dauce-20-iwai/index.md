@@ -18,7 +18,7 @@ tags:
 - visuomotor-control
 publication: '*IWAI 2020*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1007/978-3-030-64919-7_17
 image:
   focal_point: Smart
@@ -28,6 +28,8 @@ links:
   url: https://laurentperrinet.github.io/2020-09-14_IWAI
 - name: PDF
   url: https://iwaiworkshop.github.io/papers/2020/IWAI_2020_paper_19.pdf
+- name: HAL
+  url: https://hal.science/hal-03084758
 - name: Code
   url: https://github.com/laurentperrinet/2020-09-14_IWAI/
 - name: URL

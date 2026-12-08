@@ -1,5 +1,5 @@
 ---
-title: Lastest Publications
+title: Latest Publications
 widget: featured
 headless: true
 weight: 10

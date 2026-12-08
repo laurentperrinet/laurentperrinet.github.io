@@ -15,7 +15,7 @@ tags:
 - pynn
 publication: '*Annual Computational Neuroscience Meeting: BMC Neuroscience*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1186/1471-2202-8-S2-P180
 links:
 - name: URL

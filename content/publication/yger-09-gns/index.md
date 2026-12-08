@@ -41,7 +41,7 @@ projects:
 - open-science
 publication: '*Eighth Göttingen Meeting of the German Neuroscience Society*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - brain-scales
 - facets

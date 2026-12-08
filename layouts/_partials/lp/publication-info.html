@@ -1,0 +1,60 @@
+{{/*
+  Gather the bibliographic metadata of a publication page, shared by the Google Scholar
+  `citation_*` tags and the ScholarlyArticle JSON-LD.
+  Volume, issue, pages, publisher, ISSN/ISBN and school are not in the front matter, only in
+  the bundle's cite.bib (written by scripts/update_metadata.py, one `key = {value},` per line).
+  Input: the publication page. Output: dict (via return).
+*/}}
+{{ $p := . }}
+
+{{ $authors := $p.Params.authors | default (slice site.Title) }}
+{{ if not (reflect.IsSlice $authors) }}{{ $authors = slice $authors }}{{ end }}
+
+{{ $types := $p.Params.publication_types | default slice }}
+{{ if not (reflect.IsSlice $types) }}{{ $types = slice $types }}{{ end }}
+{{ $type := index $types 0 | default "" }}
+
+{{/* The venue is stored as markdown italics. */}}
+{{ $venue := $p.Params.publication | default "" | replaceRE `\*` "" | replaceRE `\s+` " " | strings.TrimSpace }}
+
+{{/* Same PDF lookup as the theme's PDF button, then a `links:` entry named "PDF". */}}
+{{ $pdf := "" }}
+{{ with $p.Resources.GetMatch (printf "%s.pdf" $p.File.ContentBaseName) }}
+  {{ $pdf = .Permalink }}
+{{ else }}
+  {{ with $p.Params.url_pdf }}
+    {{ $pdf = . | absURL }}
+  {{ else }}
+    {{ range $p.Params.links }}
+      {{ if and (not $pdf) (eq (lower (.name | default "")) "pdf") }}{{ $pdf = .url | absURL }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ $bib := dict }}
+{{ with $p.Resources.GetMatch "cite.bib" }}
+  {{ $content := .Content }}
+  {{ range $key := slice "volume" "number" "pages" "publisher" "issn" "isbn" "school" "institution" }}
+    {{ with findRESubmatch (printf `(?mi)^\s*%s\s*=\s*\{(.*)\},?\s*$` $key) $content 1 }}
+      {{ $bib = merge $bib (dict $key (index (index . 0) 1 | replaceRE `[{}]` "" | strings.TrimSpace)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ $firstpage := "" }}
+{{ $lastpage := "" }}
+{{ with $bib.pages }}
+  {{ $parts := split (replaceRE `[–—-]+` "-" .) "-" }}
+  {{ $firstpage = index $parts 0 | strings.TrimSpace }}
+  {{ if gt (len $parts) 1 }}{{ $lastpage = index $parts 1 | strings.TrimSpace }}{{ end }}
+{{ end }}
+
+{{ return dict
+  "authors" $authors
+  "type" $type
+  "venue" $venue
+  "pdf" $pdf
+  "bib" $bib
+  "firstpage" $firstpage
+  "lastpage" $lastpage
+}}

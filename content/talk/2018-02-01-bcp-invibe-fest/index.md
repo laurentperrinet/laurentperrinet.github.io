@@ -14,7 +14,7 @@ tags:
 - motion-perception
 publication: '*Visual motion Fest - Invibe Team – INT / Marseille February 1 & 2,
   2018*'
-event: Visual motion Fest - Invibe Team -- INT / Marseille February 1 and 2, 2018
+event: Visual motion Fest - Invibe Team – INT / Marseille February 1 and 2, 2018
 links:
 - name: URL
   url: https://laurentperrinet.github.io/talk/2018-02-01-bcp-invibe-fest/

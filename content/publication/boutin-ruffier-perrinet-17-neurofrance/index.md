@@ -43,7 +43,7 @@ projects:
 publication: '*NeuroFrance 2017, International Conference from the Société des Neurosciences,
   Bordeaux, France*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - doc-2-amu
 links:

@@ -1,0 +1,51 @@
+{{- /*
+  /llms.txt (https://llmstxt.org): a short Markdown summary of the site for LLMs and AI search tools.
+  Built from the superuser's author profile and the publication front matter, so it stays in sync.
+*/ -}}
+{{- $me := index (first 1 (where (where site.Pages "Section" "authors") "Params.superuser" true)) 0 -}}
+{{- $names := dict
+  "orcid" "ORCID" "google-scholar" "Google Scholar" "researcherid" "Web of Science ResearcherID"
+  "tree" "Neurotree" "github" "GitHub" "linkedin" "LinkedIn" "mastodon" "Mastodon" "bluesky" "Bluesky"
+  "wikipedia-w" "Wikidata" "hal" "HAL" "building-columns" "INT profile" "id-card" "IdRef"
+-}}
+# {{ $me.Title }}
+
+> {{ $me.Params.bio | plainify | strings.TrimSpace }}
+
+{{ $me.Content | plainify | htmlUnescape | strings.TrimSpace }}
+
+## Profiles
+
+- [Homepage]({{ site.Home.Permalink }})
+- [Author profile]({{ $me.Permalink }})
+{{- range $me.Params.social }}
+{{- if hasPrefix (.link | default "") "http" }}
+- [{{ .name | default (index $names .icon) | default (humanize .icon) }}]({{ .link }})
+{{- end }}
+{{- end }}
+
+## Main sections
+{{ range slice "publication" "talk" "project" "post" }}
+{{- with site.GetPage (printf "/%s" .) }}
+- [{{ .Title }}]({{ .Permalink }}): {{ len .RegularPages }} entries
+{{- end }}
+{{- end }}
+
+## Selected publications
+
+Featured publications first, then the most recent ones.
+{{ $pubs := where site.RegularPages "Type" "publication" }}
+{{- $featured := (where $pubs "Params.featured" true).ByDate.Reverse }}
+{{- $selection := first 20 (union $featured $pubs.ByDate.Reverse) }}
+{{- range $selection }}
+{{- $authors := .Params.authors | default slice }}
+{{- $byline := delimit (first 6 $authors) ", " }}
+{{- if gt (len $authors) 6 }}{{ $byline = printf "%s et al." $byline }}{{ end }}
+{{- $venue := .Params.publication | default "" | replaceRE `\*` "" | replaceRE `\s+` " " | strings.TrimSpace }}
+- [{{ .Title | replaceRE `\s+` " " }}]({{ .Permalink }}): {{ $byline }} ({{ .Date.Year }}){{ with $venue }}. {{ . }}{{ end }}{{ with .Params.doi }}. doi:{{ . }}{{ end }}
+{{- end }}
+
+## Optional
+
+- [Sitemap]({{ "sitemap.xml" | absURL }})
+- [RSS feed of news]({{ with site.GetPage "/post" }}{{ with .OutputFormats.Get "RSS" }}{{ .Permalink }}{{ end }}{{ end }})

@@ -15,7 +15,7 @@ categories:
 tags:
 - eye-movements
 publication_types:
-- preprint
+- manuscript
 doi: 10.48550/arXiv.2603.09613
 links:
 - name: arXiv

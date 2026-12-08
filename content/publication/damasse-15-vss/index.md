@@ -41,7 +41,7 @@ tags:
 - motion-perception
 publication: '*Proceedings of VSS*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/15.12.1019
 links:
 - name: URL

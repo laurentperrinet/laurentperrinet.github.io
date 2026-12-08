@@ -30,6 +30,8 @@ publication_types:
 - article-journal
 doi: 10.1016/j.neubiorev.2011.03.009
 links:
+- name: HAL
+  url: https://hal.science/hal-02387903
 - name: URL
   url: https://view.ncbi.nlm.nih.gov/pubmed/21421006
 ---

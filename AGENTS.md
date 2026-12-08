@@ -22,7 +22,7 @@ The configuration is primarily managed via:
 
 ## Core Tech Stack
 - Hugo + Hugo Blox Builder (Academic CV)
-- Tailwind CSS v4
+- Bootstrap 5 (Hugo Blox `blox-bootstrap/v5` module; the Tailwind mention in package.json is a starter-template leftover)
 - Metadata sync via Python scripts & BibTeX
 ## Key Commands
 - **Development**:

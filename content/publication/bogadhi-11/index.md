@@ -25,8 +25,8 @@ abstract: Accuracy in estimating an object's global motion over time is not only
   (MAP) of the posterior distribution at every time step is fed into the oculomotor
   plant to produce eye velocity responses that are compared to the human smooth pursuit
   data. The recurrent model was tuned with the variance of pursuit responses to either
-  p̈ure1̈D or r̈̈e ̈̈motion. The oculomotor plant was tuned with an independent set
-  of oculomotor data, including the effects of line length (i.e. stimulus energy)
+  "pure" 1D or "pure" 2D motion. The oculomotor plant was tuned with an independent
+  set of oculomotor data, including the effects of line length (i.e. stimulus energy)
   and directional anisotropies in the smooth pursuit responses. The model not only
   provides an accurate qualitative account of dynamic motion integration but also
   a quantitative account that is close to the smooth pursuit response across several
@@ -49,6 +49,8 @@ publication_types:
 - article-journal
 doi: 10.1016/j.visres.2010.10.021
 links:
+- name: HAL
+  url: https://hal.science/hal-02387907
 - name: URL
   url: https://doi.org/10.1016/j.visres.2010.10.021
 grants:

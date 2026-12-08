@@ -37,7 +37,7 @@ tags:
 - spiking-neural-networks
 publication: '*ICMNS 2015 conference*'
 publication_types:
-- inproceedings
+- paper-conference
 grants:
 - anr-bala-v1
 - brain-scales

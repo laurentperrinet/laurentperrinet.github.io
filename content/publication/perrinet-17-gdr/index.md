@@ -32,7 +32,7 @@ projects:
 - art-science
 publication: '*GDR Vision, Lille, 2017*'
 publication_types:
-- inproceedings
+- paper-conference
 links:
 - name: PDF
   url: https://github.com/NaturalPatterns/2017-10-12_GDR/raw/master/2017-10-12_PerrinetRey2017poster.pdf

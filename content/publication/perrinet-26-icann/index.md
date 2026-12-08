@@ -12,11 +12,13 @@ tags:
 - neuromorphic-computing
 - spiking-neural-networks
 publication: '*35th International Conference on Artificial Neural Networks (ICANN
-  2026)-  Special Session on Recent Advances in Spiking Neural Networks*'
+  2026) – Special Session on Recent Advances in Spiking Neural Networks*'
 publication_types:
 - paper-conference
 doi: 10.1007/978-3-032-38398-3_22
 links:
+- name: HAL
+  url: https://hal.science/hal-05840900
 - name: Code
   url: https://github.com/SpikeAI/MNESIS
 - name: URL

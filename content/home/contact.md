@@ -32,7 +32,23 @@ content:
   - icon: orcid
     icon_pack: ai
     name: OrcID
-    link: http://orcid.org/0000-0002-9536-010X
+    link: https://orcid.org/0000-0002-9536-010X
+  - icon: hal
+    icon_pack: ai
+    name: HAL
+    link: https://cv.hal.science/laurent-perrinet
+  - icon: id-card
+    icon_pack: fas
+    name: IdRef
+    link: https://www.idref.fr/074493701
+  - icon: building-columns
+    icon_pack: fas
+    name: INT
+    link: https://www.int.univ-amu.fr/en/member/perrinet.l
+  - icon: wikipedia-w
+    icon_pack: fab
+    name: Wikidata
+    link: https://www.wikidata.org/wiki/Q41044602
   - icon: mastodon
     icon_pack: fab
     name: mastodon
@@ -48,7 +64,7 @@ content:
   - icon: semanticscholar
     icon_pack: simple-icons
     name: openAlex
-    link: https://openalex.org/works?page=3&filter=authorships.author.id:a5010769763
+    link: https://openalex.org/works?filter=authorships.author.id:a5010769763
   - icon: researcherid
     icon_pack: ai
     name: ResearcherID

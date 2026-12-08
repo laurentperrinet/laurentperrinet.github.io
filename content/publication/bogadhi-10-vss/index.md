@@ -16,7 +16,7 @@ projects:
 - codde
 publication: '*Vision Science Society*'
 publication_types:
-- inproceedings
+- paper-conference
 doi: 10.1167/10.7.545
 links:
 - name: URL
