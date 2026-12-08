@@ -1,5 +1,5 @@
 ---
-title: ANR PredictEye (2018/2020)
+title: ANR PredictEye (2018/2022)
 date: 2016-04-27 00:00:00
 authors:
 - anna-montagnini
@@ -23,4 +23,4 @@ The objectives of PREDICTEYE is to rigorously test and define the functional and
 
 Acknowledgement
 
-    This work was supported by ANR project "PredictEye" ANR-XXXX.
+    This work was supported by ANR project "PredictEye" ANR-18-CE37-0019.

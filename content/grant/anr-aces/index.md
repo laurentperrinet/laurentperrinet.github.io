@@ -15,6 +15,7 @@ tags:
 - bayesian-modelling
 - eye-movements
 summary: Assignment of credit and constraints on eye movement learning (2022/2026).
+doi: 10.67599/ANR-21-CE28-0013
 show_date: false
 ---
 Contextual motor adaptation is the ability to produce different motor responses depending on different contingencies signaled by specific cues or contexts. This requires to learn the relation between antecedent stimuli, that signal the future state of the environment, motor responses, and outcomes. A wealth of research have demonstrated that motor systems such as the saccadic or the pursuit eye movement system may simultaneously adapt in two opposite directions (for instance increasing and decreasing the saccade amplitudes) when a context, such as the orbital position of the eye before the movement, signals different contingencies for each response.
@@ -35,4 +36,4 @@ To solve this problem, the ACEs project relies on a general conceptual framework
 
 ## Acknowledgement
 
-> This work was supported by ANR project ANR-21-CE28-0013 "ANR ACES".
+> This work was supported by ANR project ANR-21-CE28-0013 "ANR ACES" (https://doi.org/10.67599/ANR-21-CE28-0013).

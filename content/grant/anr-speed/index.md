@@ -22,4 +22,4 @@ The current proposal brings together psychophysicists, oculomotor scientists and
 
 Acknowledgement
 
-    This work was supported by ANR project "ANR Speed" ANR-13-BSHS2-0006.    
+    This work was supported by ANR project "ANR Speed" ANR-13-BSH2-0006.    

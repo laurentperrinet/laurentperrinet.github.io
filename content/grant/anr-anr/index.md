@@ -17,6 +17,7 @@ tags:
 - spiking-neural-networks
 slides: 2020-12-10_agileneurobot_anr
 summary: Robots aériens agiles bio-mimetiques pour le vol en conditions réelles
+doi: 10.67599/ANR-20-CE23-0021
 show_date: false
 ---
 <!-- youtube-dl https://www.youtube.com/watch\?v\=36CTDiJjQ8I -->
@@ -46,4 +47,4 @@ Autonomous aerial robots would be essential tools in search and rescue operation
 
 ## Acknowledgement
 
-This work was supported by ANR project "AgileNeuRobot" N° ANR-20-CE23-0021.
+This work was supported by ANR project "AgileNeuRobot" N° ANR-20-CE23-0021 (https://doi.org/10.67599/ANR-20-CE23-0021).

@@ -13,6 +13,7 @@ tags:
 - current-grant
 - motion-perception
 summary: Dynamical marmoset visuomotor cortical networks for catching a real object in motion - ANR MarmoCatch (2023-10/2029-04)
+doi: 10.67599/ANR-23-CE37-0024
 show_date: false
 ---
 ## Project details
@@ -36,4 +37,4 @@ Marmosets are trained to catch a physical handle whose position and orientation 
 
 ## Acknowledgement
 
-This work was supported by ANR project "MarmoCatch" N° ANR-23-CE37-0024.
+This work was supported by ANR project "MarmoCatch" N° ANR-23-CE37-0024 (https://doi.org/10.67599/ANR-23-CE37-0024).
