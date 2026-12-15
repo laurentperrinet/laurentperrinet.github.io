@@ -30,6 +30,8 @@ removePathAccents: false
 
 build:
   writeStats: true
+# Publish pages dated in the future (upcoming talks, posts) before their date.
+buildFuture: true
 enableGitInfo: false
 summaryLength: 30
 pagination:
