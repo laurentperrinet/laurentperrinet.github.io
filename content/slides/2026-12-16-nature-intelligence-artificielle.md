@@ -1,7 +1,7 @@
 ---
 title: 2026-12-16-nature-intelligence-artificielle
 date: '2026-12-16T12:00:00+01:00'
-publishDate: '2026-12-15T21:40:00Z'
+publishDate: '2026-12-15T20:30:00Z'
 authors:
 - Laurent U Perrinet
 categories:
