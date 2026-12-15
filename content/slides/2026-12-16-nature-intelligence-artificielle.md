@@ -35,8 +35,6 @@ summary: La nature de l'intelligence artificielle
 type: slides
 ---
 
-<section>
-
 # [La nature de l'intelligence artificielle](https://laurentperrinet.github.io/slides/2026-12-16-nature-intelligence-artificielle/?transition=fade)
 ## *[Laurent U Perrinet](https://laurentperrinet.github.io/talk/2026-12-16-nature-intelligence-artificielle/)*
 ### <u>[Séminaire Dualsun, Le LICA & son Tiers-Lab des Transitions, Marseille](https://www.lica-europe.org/tiers-lab-des-transitions-marseille)</u>
@@ -59,11 +57,7 @@ Contact me @ [laurent.perrinet@univ-amu.fr](mailto:laurent.perrinet@univ-amu.fr)
 Bonjour à toutes et à tous, et merci aux organisateurs du séminaire Dualsun et au LICA pour l'invitation. Je suis Laurent Perrinet, chercheur au Institut de Neurosciences de la Timone, à Marseille. Aujourd'hui, je voudrais parler d'intelligence artificielle — mais pas de la manière de l'utiliser : de sa nature. Ce qu'est ces machines, vraiment. Pour y répondre, je vais la mettre en regard d'une seule autre intelligence que nous connaissions : le cerveau. Les slides et les références sont sur mon site web. J'en ai pour une vingtaine de minutes, puis je serai tout à fait disponible pour vos questions. Commençons par le commencement : pourquoi l'intelligence est-elle même une question ?
 {{< /speaker_note >}}
 
-</section>
-
 ---
-
-<section>
 
 ## Pourquoi l'intelligence ?
 
@@ -89,11 +83,7 @@ Les systèmes vivants sont formidables : de la naissance à la mort, ils ne s'ef
 - Crick (1994), *The Astonishing Hypothesis* : « You, your joys and your sorrows, your memories and your ambition, your sense of personal identity and free will, are in fact no more than the behavior of a vast assembly of nerve cells and their associated molecules. » La formulation précédente était une paraphrase, pas une citation verbatim
 {{< /speaker_note >}}
 
-</section>
-
 ---
-
-<section>
 
 ## Pourquoi parler d'intelligence artificielle, aujourd'hui ?
 
@@ -119,8 +109,6 @@ Aujourd'hui, l'intelligence artificielle est partout : modèles de langage, agen
 
 ---
 
-<section>
-
 ## Le cerveau, une machine économe
 
 {{% fragment %}}<iframe src="https://spikeai.github.io/MNESIS/izhikevich.html" width="100%" height="550" frameborder="0" allowfullscreen></iframe>{{% /fragment %}}
@@ -144,8 +132,6 @@ Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule
 {{< /speaker_note >}}
 
 ---
-
-<section>
 
 ## Nous, face à l'intelligence artificielle 
 
@@ -172,8 +158,6 @@ Et nous, face à ces machines ? Pour répondre, je n'ai pas cité d'experts : je
 
 ---
 
-<section>
-
 # [La nature de l'intelligence artificielle](https://laurentperrinet.github.io/slides/2026-12-16-nature-intelligence-artificielle/?transition=fade)
 ## *[Laurent U Perrinet](https://laurentperrinet.github.io/talk/2026-12-16-nature-intelligence-artificielle/)*
 ### <u>[Séminaire Dualsun, Le LICA & son Tiers-Lab des Transitions, Marseille](https://www.lica-europe.org/tiers-lab-des-transitions-marseille)</u>
@@ -194,5 +178,3 @@ Contact me @ [laurent.perrinet@univ-amu.fr](mailto:laurent.perrinet@univ-amu.fr)
 
 Merci de votre attention ! Les slides et les références sont sur mon site, et je suis tout à fait disponible pour vos questions.
 {{< /speaker_note >}}
-
-</section>
