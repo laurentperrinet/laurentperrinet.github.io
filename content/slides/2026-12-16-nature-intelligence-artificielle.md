@@ -111,7 +111,8 @@ L'intelligence artificielle est partout : modèles de langage, agents autonomes,
 
 ## Le cerveau, une machine économe
 
-{{< figure src="https://github.com/SpikeAI/2022_polychronies-review/raw/c509f781ac0d6d874c92e54080d6f96a520c32a7/figures/LIF.gif" title="Review on Precise Spiking Motifs ([Grimaldi *et al*, 2023](https://laurentperrinet.github.io/publication/grimaldi-22-polychronies/))" width="80%" >}}
+{{% fragment %}}<iframe src="https://spikeai.github.io/MNESIS/izhikevich.html" width="100%" height="550" frameborder="0" allowfullscreen></iframe>{{% /fragment %}}
+
 
 {{< speaker_note >}}
 **≈ 1 min 30 s**
@@ -128,13 +129,10 @@ Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule
 ---
 
 
-## La nature de l'intelligence artificielle : ce qu'on peut en dire
+## Nous, face à l'intelligence artificielle 
 
-<ol class="outline">
-  <li class="fragment"><strong>Une IA statistique</strong><span>Elle prédit, elle génère : c'est déjà beaucoup</span></li>
-  <li class="fragment"><strong>Une IA sans corps ni biographie</strong><span>Elle oublie, elle ne vit pas le monde</span></li>
-  <li class="fragment"><strong>Une intelligence naturelle à réinventer</strong><span>Économie, mémoire, incarnation : les leçons du vivant</span></li>
-</ol>
+{{% fragment %}}{{< figure src="https://media.neuromatch.social/media_attachments/files/117/784/071/925/422/540/original/62bb155cae143286.png" width="60%" >}}{{% /fragment %}}
+
 
 {{< speaker_note >}}
 **≈ 1 min 30 s**
