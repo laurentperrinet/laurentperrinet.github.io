@@ -60,11 +60,35 @@ Contact me @ [laurent.perrinet@univ-amu.fr](mailto:laurent.perrinet@univ-amu.fr)
 Bonjour à toutes et à tous, et merci aux organisateurs du séminaire Dualsun et au LICA pour l'invitation. Je suis Laurent Perrinet, chercheur au Institut de Neurosciences de la Timone, à Marseille. Aujourd'hui, je voudrais parler d'une question qui nous concerne tous : la nature de l'intelligence artificielle. Qu'est-ce que l'IA est vraiment capable de faire, et qu'est-ce que le cerveau, lui, sait faire ? Les slides et les références sont sur mon site web. Mais avant tout : qu'appelle-t-on intelligence ?
 {{< /speaker_note >}}
 
-</section>
-
 ---
 
-<section>
+## Pourquoi l'intelligence ?
+
+{{% fragment %}}{{< figure src="https://laurentperrinet.github.io/talk/2026-11-09-forum-numerica/featured.png" width="60%" >}}{{% /fragment %}}
+
+{{< speaker_note >}}
+**≈ 2 min 30 s** (without digressions; the story is the longest part of the intro)
+
+- living systems are amazing, they keep their order from birth to death, without collapsing
+- 2nd law: random collisions -> entropy grows (gas in two boxes with a hole distribute pressure)
+- Shannon: order/disorder is measurable in bits (entropy, mutual information)
+- Maxwell's demon: a sorter that uses information to undo it = needs a memory
+- the baby piling up blocks is a demon (and he pays the bill: he eats)
+- Crick: the mind is the behaviour of nerve cells -> let's model them
+
+
+Living systems are amazing: from birth to death, they do not collapse into disorder, they maintain their structure and function over time. Yet quantifying this order is surprisingly simple: thanks to Claude Shannon, a system can be described by the information it holds, in bits, through its entropy or the mutual information between its parts, which are immensely useful in neuroscience. Now, the second law of thermodynamics says that the entropy of an isolated system never decreases, because its parts interact randomly, and this gives absolute, newtonian time its arrow. Imagine a box with two compartments, one full of gas, one empty. Open a small hole between them: by random collisions the gas spreads into both compartments, and entropy increases. Can we go back? Maxwell imagined a little demon sitting at the hole, who lets a molecule through only when it is heading to the left. Order emerges again, and the entropy of the gas decreases! The trick is that the demon uses information: it must observe each molecule and remember what it saw. Knowing dependencies across space and time is what lets a system locally resist disorder, and holding such information over time is what we call memory. Here is a picture of such a Maxwell demon: this baby is piling up blocks. He knows, and that is why he is happy, that if he does not act, the second law will win and the tower will collapse. And unlike Maxwell's demon, he pays his thermodynamic bill: he eats. As Francis Crick put it, we are "no more than the behavior of a vast assembly of nerve cells and their associated molecules". So let's model them, and see how memory is modelled today.
+
+
+- the second law concerns isolated systems; living systems are open and export entropy (heat) to their environment (Schrödinger, 1944, *What is Life?*): they do not violate it
+- Shannon (1948), *A Mathematical Theory of Communication*, Bell System Technical Journal 27:379-423
+- the demon does not violate it either: Szilard (1929) and Brillouin (1951) showed that measuring costs entropy; Landauer (1961) and Bennett (1982) showed that the cost is paid when the demon's memory is erased, at least k T ln 2 per bit. The demon's memory is the key
+- Maxwell (1867, letter to Tait); the original demon sorts fast from slow molecules, the one-way door is the Szilard-style simplification
+- experimental demon: Toyabe et al. (2010), Nature Physics 6:988-992
+- Crick (1994), *The Astonishing Hypothesis*: "You, your joys and your sorrows, your memories and your ambition, your sense of personal identity and free will, are in fact no more than the behavior of a vast assembly of nerve cells and their associated molecules." The previous wording was a paraphrase, not a verbatim quote
+{{< /speaker_note >}}
+
+---
 
 ## Pourquoi parler d'intelligence artificielle, aujourd'hui ?
 
@@ -99,38 +123,6 @@ L'intelligence artificielle est partout : modèles de langage, agents autonomes,
 
 
 Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule — pour toutes nos capacités cognitives. Comment ? Il calcule avec des spikes : des événements « tout ou rien », espacés dans le temps, si bien que l'énergie n'est dépensée que quand quelque chose se passe. Le neurone le plus simple, le neurone integrate-and-fire, intègre un courant à travers sa membrane, qui « fuit » vers le repos ; quand le potentiel dépasse un seuil, le neurone déclenche un spike, puis se réinitialise. Remarquez un détail : la fuite impose la mémoire d'un seul neurone — dix à vingt millisecondes. C'est très court. Comment le cerveau se souvient-il donc pendant des secondes, des heures, toute une vie ? C'est la question suivante.
-{{< /speaker_note >}}
-
----
-
-## Se souvenir : la mémoire du cerveau n'est pas un disque dur
-
-{{< speaker_note >}}
-**≈ 1 min 30 s**
-
-- la mémoire de travail : quelques secondes, quelques éléments — mais sans disque dur
-- le cerveau n'écrit pas dans un fichier : l'information vit dans la dynamique du réseau
-- les chaînes de groups polychrones : des motifs de spikes qui s'enchaînent par leurs délais
-- nos travaux (MNESIS) : des réseaux de neurones à spikes avec une mémoire de plusieurs secondes
-
-
-Le cerveau n'a pas de disque dur. Sa mémoire de travail — retenir un numéro de téléphone le temps de le composer — dure quelques secondes et se sature vite. Et pourtant le cerveau y parvient. Comment ? L'information n'est pas écrite dans un fichier : elle vit dans la dynamique du réseau lui-même, dans la façon dont les neurones s'enchaînent. Des travaux sur les « groupes polychrones » — des motifs de spikes qui se réactivent les uns les autres avec des délais précis — montrent comment un réseau de neurones à spikes peut retenir des motifs pendant des secondes, deux ordres de magnitude plus longtemps que la fuite membranaire. C'est ce que nous explorons dans nos modèles MNESIS : mettre la mémoire dans les délais, pas dans un support.
-{{< /speaker_note >}}
-
----
-
-## Une IA qui aurait un corps ?
-
-{{< speaker_note >}}
-**≈ 1 min**
-
-- l'IA « incarnée » : robots, robotique, interaction avec le monde
-- l'intelligence naît de la boucle perception-action, pas de la seule prédiction
-- l'économie du vivant : chaque geste calcule moins cher qu'un calcul abstrait
-- question ouverte : l'IA aura-t-elle un corps, ou vivra-t-elle sans ?
-
-
-Une troisième piste : l'intelligence artificielle incarnée. Des robots apprennent à interagir avec le monde physique — marcher, attraper, éviter. L'hypothèse forte est que l'intelligence naît de la boucle perception-action, et non de la seule prédiction de texte. Le vivant, lui, a résolu ce problème il y a des millions d'années : chaque geste est un calcul économique, ancré dans des contraintes physiques. La question ouverte de cette causerie : l'IA de demain aura-t-elle un corps, ou vivra-t-elle sans — dans le cloud, sans faim, sans mort ? Je n'ai pas de réponse, mais le cerveau suggère que la première option a des avantages.
 {{< /speaker_note >}}
 
 ---
@@ -179,5 +171,3 @@ Contact me @ [laurent.perrinet@univ-amu.fr](mailto:laurent.perrinet@univ-amu.fr)
 
 Merci de votre attention ! Les slides et les références sont sur mon site, et je suis tout à fait disponible pour vos questions.
 {{< /speaker_note >}}
-
-</section>
