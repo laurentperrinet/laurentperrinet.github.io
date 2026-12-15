@@ -1,14 +1,22 @@
 ---
-title: 'Art, Neuroscience and the Surprise of Seeing'
+title: Art, Neuroscience and the Surprise of Seeing
 authors:
 - Laurent U Perrinet
-- etienne-rey
+- Étienne Rey
 date: 2026-11-26 09:45:00
 publishDate: '2026-10-23T16:56:41.214606Z'
 publication_types:
 - paper-conference
 publication: '*NeuroDays 2026: The Art of Neuroscience*'
-abstract: 'To open these days devoted to the links between the arts and neuroscience, I will argue that artistic practice is a form of research, and vice versa: a quest for knowledge and surprise that shares many features with the scientific approach, particularly in exploring our perception and cognition. I will first revisit a few classic, widely discussed works, looking at them from this specific angle. I will then present an active collaboration with the artist Étienne Rey at the Friche la Belle de Mai, to show in concrete terms how we have brought artistic creation and neuroscience into dialogue. Finally, I will show how this dialogue comes back to the lab, into our models of vision.'
+abstract: 'To open these days devoted to the links between the arts and neuroscience,
+  I will argue that artistic practice is a form of research, and vice versa: a quest
+  for knowledge and surprise that shares many features with the scientific approach,
+  particularly in exploring our perception and cognition. I will first revisit a few
+  classic, widely discussed works, looking at them from this specific angle. I will
+  then present an active collaboration with the artist Étienne Rey at the Friche la
+  Belle de Mai, to show in concrete terms how we have brought artistic creation and
+  neuroscience into dialogue. Finally, I will show how this dialogue comes back to
+  the lab, into our models of vision.'
 categories:
 - Behavioural Neuroscience
 - Visual Neuroscience
@@ -21,10 +29,10 @@ tags:
 projects:
 - art-science
 links:
-- name: Conference
-  url: https://gisartseduc.hypotheses.org/1632
 - name: LinkedIn
   url: https://www.linkedin.com/posts/art-neuroscience-neurodays-share-7478527209096466433-mPA1/
+- name: Conference
+  url: https://gisartseduc.hypotheses.org/1632
 - name: URL
   url: https://neurodays2026.sciencesconf.org/resource/page/id/6
 event: 'NeuroDays 2026: The Art of Neuroscience'

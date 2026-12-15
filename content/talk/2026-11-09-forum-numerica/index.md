@@ -8,8 +8,8 @@ publication_types:
 - paper-conference
 publication: '*Forum Numerica seminar series, Academy of Excellence "Networks, Information
   and Digital society", Université Côte d''Azur*'
-abstract: 'Modelling working memory ---the ability to store and recall precise temporal
-  patterns--- remains an open challenge in computational neuroscience. While recent
+abstract: 'Modelling working memory —the ability to store and recall precise temporal
+  patterns— remains an open challenge in computational neuroscience. While recent
   advances evolved from Long Short-Term Memory networks to transformer architectures,
   which excel at linking long-range associations, these models deviate from biological
   plausibility: they are massive and energy-intensive. I will present our recent work
@@ -35,10 +35,8 @@ links:
   url: https://www.linkedin.com/events/7518936067618566144/
 - name: URL
   url: https://ds4h.univ-cotedazur.eu/research-and-labs/forum-numerica-seminar-series/forum-numerica-laurent-perrinet-cnrs-aix-marseille-university-modelling-memory-to-understand-the-brain
-- name: YouTube
-  url: https://ds4h.univ-cotedazur.eu/research-and-labs/forum-numerica-seminar-series/forum-numerica-laurent-perrinet-cnrs-aix-marseille-university-modelling-memory-to-understand-the-brain
-event: Forum Numerica seminar series, Academy of Excellence \"Networks, Information
-  and Digital society\", Université Côte d'Azur
+event: Forum Numerica seminar series, Academy of Excellence "Networks, Information
+  and Digital society", Université Côte d'Azur
 slides: 2026-11-09-forum-numerica
 ---
 
