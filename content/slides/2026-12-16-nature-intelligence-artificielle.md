@@ -103,7 +103,7 @@ Living systems are amazing: from birth to death, they do not collapse into disor
 - ma thèse : on ne comprend pas la nature de l'IA sans regarder le cerveau, et inversement
 
 
-L'intelligence artificielle est partout : modèles de langage, agents autonomes, robots. On parle d'IA comme d'une nouvelle denrée technologique, comparable à l'électricité. Mais de quoi s'agit-il vraiment ? Y a-t-il une « intelligence » dans ces systèmes, ou seulement de la statistique à très grande échelle ? Le mot « artificielle » trahit une intuition : il existerait une intelligence « naturelle », celle du cerveau, et l'IA n'en serait qu'une imitation. Ma thèse aujourd'hui est double : on ne comprend pas la nature de l'IA sans regarder ce que fait le cerveau ; et le cerveau, lui, a encore des choses à apprendre de l'IA. Regardons d'abord ce que sait faire nos systèmes actuels.
+L'intelligence artificielle est partout : modèles de langage, agents autonomes, robots. On parle d'IA comme d'une nouvelle denrée technologique, comparable à l'électricité. Mais de quoi s'agit-il vraiment ? Y a-t-il une « intelligence » dans ces systèmes, ou seulement de la statistique à très grande échelle ? Le mot « artificielle » trahit une intuition : il existerait une intelligence « naturelle », celle du cerveau, et l'IA n'en serait qu'une imitation. Ma thèse aujourd'hui est double : on ne comprend pas la nature de l'IA sans regarder ce que fait le cerveau ; et le cerveau, lui, a encore des choses à apprendre de l'IA. Regardons d'abord ce que le cerveau, lui, sait faire.
 {{< /speaker_note >}}
 
 
@@ -123,7 +123,7 @@ L'intelligence artificielle est partout : modèles de langage, agents autonomes,
 - la fuite = la mémoire d'un seul neurone : 10 à 20 millisecondes
 
 
-Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule — pour toutes nos capacités cognitives. Comment ? Il calcule avec des spikes : des événements « tout ou rien », espacés dans le temps, si bien que l'énergie n'est dépensée que quand quelque chose se passe. Le neurone le plus simple, le neurone integrate-and-fire, intègre un courant à travers sa membrane, qui « fuit » vers le repos ; quand le potentiel dépasse un seuil, le neurone déclenche un spike, puis se réinitialise. Remarquez un détail : la fuite impose la mémoire d'un seul neurone — dix à vingt millisecondes. C'est très court. Comment le cerveau se souvient-il donc pendant des secondes, des heures, toute une vie ? C'est la question suivante.
+Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule — pour toutes nos capacités cognitives. Comment ? Il calcule avec des spikes : des événements « tout ou rien », espacés dans le temps, si bien que l'énergie n'est dépensée que quand quelque chose se passe. Le neurone le plus simple, le neurone integrate-and-fire, intègre un courant à travers sa membrane, qui « fuit » vers le repos ; quand le potentiel dépasse un seuil, le neurone déclenche un spike, puis se réinitialise. Remarquez un détail : la fuite impose la mémoire d'un seul neurone — dix à vingt millisecondes. C'est très court. Comment le cerveau se souvient-il donc pendant des secondes, des heures, toute une vie ? L'animation à l'écran montre une réponse possible : dans un réseau de neurones à spikes, la mémoire peut vivre dans les délais, pas dans un support.
 {{< /speaker_note >}}
 
 ---
@@ -131,19 +131,26 @@ Le cerveau, lui, consomme une vingtaine de watts — l'équivalent d'une ampoule
 
 ## Nous, face à l'intelligence artificielle 
 
-{{% fragment %}}{{< figure src="https://media.neuromatch.social/media_attachments/files/117/784/071/925/422/540/original/62bb155cae143286.png" width="60%" >}}{{% /fragment %}}
+{{% fragment %}}{{< figure src="https://media.neuromatch.social/media_attachments/files/117/784/071/925/422/540/original/62bb155cae143286.png" title="Justifiabilité éthique de l'usage de l'IA selon la fréquence d'usage ([enquête CONECT-INT](https://conect-int.github.io/2026-12_Usage_of_Generative_AI/))" width="60%" >}}{{% /fragment %}}
 
+Enquête « [What's your usage of Generative AI?](https://github.com/CONECT-INT/2026-12_Usage_of_Generative_AI) » · [Résultats](https://conect-int.github.io/2026-12_Usage_of_Generative_AI/)
 
 {{< speaker_note >}}
 **≈ 1 min 30 s**
 
-- l'IA actuelle est une intelligence statistique : puissante, mais limitée
-- elle n'a ni corps, ni biographie, ni mémoire cumulative
-- le vivant offre trois leçons : économie, mémoire dynamique, incarnation
-- l'avenir de l'IA passera peut-être par ces leçons
+- pour conclure, regardons-nous : enquête anonyme lancée à l'INT (30 nov. - 7 déc. 2026), 402 réponses
+- 74 % utilisent l'IA fréquemment ou tous les jours ; 63 % paient un abonnement ; un seul modèle en médiane
+- le graphique : justifiabilité éthique selon la fréquence — plus on utilise, plus on justifie ; mais des doutes persistent chez les utilisateurs quotidiens
+- échantillon auto-sélectionné, anonyme, auto-déclaré : une photo d'instant, pas un recensement
+- notre rapport à l'IA n'est pas neutre : usage, confiance et doute coexistent
 
 
-Pour conclure : qu'est-ce que l'intelligence artificielle, vraiment ? C'est d'abord une intelligence statistique — elle prédit et génère, et c'est déjà une chose remarquable. Mais c'est une intelligence sans corps et sans biographie : elle oublie, elle ne traverse pas le monde. Le vivant, lui, nous enseigne trois leçons pour la suite : l'économie — calculer avec le moins d'énergie possible ; la mémoire — la faire vivre dans la dynamique, pas dans un support ; et l'incarnation — ancrer l'intelligence dans une boucle perception-action. L'avenir de l'intelligence artificielle passera peut-être par ces leçons. Merci de votre attention.
+Pour conclure, regardons-nous. À l'Institut de Neurosciences de la Timone, nous avons lancé une enquête anonyme — « What's your usage of Generative AI? » — auprès des chercheurs, doctorants et ingénieurs : du 30 novembre au 7 décembre 2026, 402 réponses. Que voit-on ? 74 % des répondants utilisent l'IA fréquemment ou tous les jours ; 63 % paient un abonnement ; la majorité se sert d'un seul modèle. Et le graphique à l'écran montre la justifiabilité éthique de l'usage, selon la fréquence : plus on utilise l'IA, plus on tend à la considérer justifiable — mais chez les utilisateurs quotidiens eux-mêmes, un nombre notable la juge injustifiable ou seulement légèrement justifiable. Autrement dit, notre rapport à l'intelligence artificielle n'est pas neutre : l'usage, la confiance et le doute cohabitent. Cette enquête est un échantillon auto-sélectionné, anonyme et auto-déclaré — une photo d'instant, pas un recensement — mais elle nous donne un premier regard sur nous-mêmes, face à l'IA.
+
+- dépôt : https://github.com/CONECT-INT/2026-12_Usage_of_Generative_AI (notebook d'analyse, données brutes, page de résultats)
+- résultats : https://conect-int.github.io/2026-12_Usage_of_Generative_AI/
+- enquête : https://framaforms.org/whats-your-usage-of-generative-ai-1795446216
+- chiffres clés : 402 réponses ; 74 % fréquemment ou quotidiennement ; 63 % d'abonnement payant ; 1 modèle en médiane
 {{< /speaker_note >}}
 
 ---
