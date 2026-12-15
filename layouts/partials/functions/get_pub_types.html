@@ -1,0 +1,7 @@
+{{/* Local override of the blox-bootstrap v5.9.7 template (module is EOL): Site.Data -> hugo.Data, removed in Hugo v0.172. */}}
+{{/* Get Publication Types */}}
+{{ $pub_types := slice }}
+{{ range hugo.Data.publication_types.types }}
+  {{ $pub_types = $pub_types | append (i18n . | default "Uncategorized") }}
+{{ end }}
+{{ return $pub_types }}
