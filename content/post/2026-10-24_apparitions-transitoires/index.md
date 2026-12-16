@@ -1,11 +1,11 @@
 ---
 title: Apparitions transitoires
 date: 2026-10-24 00:00:00
-lastmod: 2026-11-11 00:00:00
+lastmod: 2026-12-16 00:00:00
 authors:
 - etienne-rey
 - laurent-u-perrinet
-subtitle: 'Peinture pigmentaire pour le campus Doua (Villeurbanne) : commande publique / 1 % artistique de la Métropole de Lyon, 2026.'
+subtitle: 'Peinture pigmentaire pour le campus Doua (Villeurbanne) : commande publique / 1 % artistique de la Métropole de Lyon, 2027.'
 draft: false
 categories:
 - Visual Neuroscience
@@ -15,7 +15,7 @@ tags:
 projects:
 - art-science
 image:
-  caption: Étienne Rey, *Apparitions transitoires* (vue du projet). © Etienne Rey, Adagp Paris 2026.
+  caption: Étienne Rey, *Apparitions transitoires* (vue du projet). © Etienne Rey, Adagp Paris 2027.
 summary: "Deux trames pigmentaires superposées interagissent par effet de moiré :
   le motif n'existe pas dans les couches elles-mêmes, il émerge de leur superposition
   et se reconfigure à chaque déplacement du regard."
@@ -26,27 +26,27 @@ summary: "Deux trames pigmentaires superposées interagissent par effet de moir�
 {{% callout note %}}
 Depuis 2011, Étienne Rey collabore avec le Dr [Laurent Perrinet](/author/laurent-u-perrinet/), de l'[Institut de Neurosciences de la Timone](https://www.int.univ-amu.fr/). Ensemble, ils explorent le domaine de la perception à l'intersection de leurs disciplines respectives, en combinant science et art pour développer de nouvelles approches perceptives. Pour cette œuvre, Laurent Perrinet a participé au développement algorithmique.
 
-Sélection de réalisations : [Tropiques (2013) et Space Odyssey (2015-2024)](/post/2013-10-10_tropique/), [Trame Elasticité (2016)](/post/2018-04-10_trames/), [Turbulences (2018)](/post/2018-01-20_turbulences/), [Instabilités et Delaunay (2019)](/post/2021-10-04_interstices/), [La vibration des apparences (2024-2025)](/post/2024-11-07_vibration-apparences/), [Apparitions transitoires (2026)](/post/2026-10-24_apparitions-transitoires/), [Horizon commun (2026)](/post/2026-10-24_horizon-commun/), Azur (2028).
+Sélection de réalisations : [Tropiques (2013) et Space Odyssey (2015-2024)](/post/2013-10-10_tropique/), [Trame Elasticité (2016)](/post/2018-04-10_trames/), [Turbulences (2018)](/post/2018-01-20_turbulences/), [Instabilités et Delaunay (2019)](/post/2021-10-04_interstices/), [La vibration des apparences (2024-2025)](/post/2024-11-07_vibration-apparences/), [Apparitions transitoires (2027)](/post/2026-10-24_apparitions-transitoires/), [Horizon commun (2026)](/post/2026-10-24_horizon-commun/), Azur (2028).
 {{% /callout %}}
 
-{{< figure src="featured.jpg" title="Étienne Rey, *Apparitions transitoires* (vue du projet). © Etienne Rey, Adagp Paris 2026." alt="Vue du projet Apparitions transitoires : une trame pigmentaire bleue en moiré sur un mur du campus Doua." >}}
+{{< figure src="featured.jpg" title="Étienne Rey, *Apparitions transitoires* (vue du projet). © Etienne Rey, Adagp Paris 2027." alt="Vue du projet Apparitions transitoires : une trame pigmentaire bleue en moiré sur un mur du campus Doua." >}}
 
 ## Une peinture où le motif naît de la superposition
 
-*Apparitions transitoires* est une peinture pigmentaire composée de deux couches superposées, dans deux formats : 6 × 1,7 m et 4,1 × 1,7 m. Les deux trames interagissent par effet de moiré.
+*Apparitions transitoires* est une peinture pigmentaire composée de deux couches superposées, disposées sur deux murs : au nord, « Fluctuations » (trame polaire), 4,1 × 1,7 m ; à l'ouest, « Interférences » (trame de Young), 6 × 1,7 m. Matériaux : acier thermolaqué, verre architectural sérigraphié, aluminium sérigraphié, projecteurs LED.
 
-Cet effet de grossissement optique, visible par les passants et les usagers, rend perceptible une dynamique qui, à l'échelle quantique, caractérise la matière même : un système n'est jamais dans un état fixe, il fluctue, et ce que l'on en perçoit dépend de l'acte d'observation.
+L'œuvre rend sensible, à l'échelle du corps, une logique que les nanosciences abordent à l'échelle de l'atome : l'émergence de formes à partir de l'interaction de couches, et la dépendance de ce que l'on perçoit aux conditions du regard. Deux trames pigmentaires superposées engendrent un effet de moiré, forme tierce absente de chaque couche prise seule, que la lumière et le déplacement des publics activent et recomposent sans cesse.
 
-L'œuvre ne représente pas le quantique. Elle en transpose la structure logique dans le registre sensible : là où l'instrument traduit un signal, l'œuvre fait éprouver une instabilité.
+Au nord, une géométrie polaire proche de l'organisation de la rétine ; à l'ouest, une référence formelle des fentes de Young. Disposés à 90° l'un de l'autre, les deux éléments offrent deux points de vue sur un même phénomène, de face et de côté. L'œuvre opère comme une expérience de pensée rendue matérielle : elle transpose une structure logique dans le registre de l'expérience perceptive. L'œuvre ne représente pas la nanophysique : là où l'instrument traduit un signal, l'œuvre fait éprouver une instabilité.
 
-{{< figure src="vue-2.jpg" title="Étienne Rey, *Apparitions transitoires* (vue du projet, second format). © Etienne Rey, Adagp Paris 2026." alt="Vue du projet Apparitions transitoires : une trame de lignes verticales bleues, en perspective sur un mur." >}}
+{{< figure src="vue-2.jpg" title="Étienne Rey, *Apparitions transitoires* (vue du projet, second format). © Etienne Rey, Adagp Paris 2027." alt="Vue du projet Apparitions transitoires : une trame de lignes verticales bleues, en perspective sur un mur." >}}
 
 ### Informations pratiques
 
-- Œuvre : peinture pigmentaire, deux couches superposées, 6 × 1,7 m et 4,1 × 1,7 m.
-- Artiste-auteur : Étienne Rey.
-- Développement algorithmique en collaboration avec le Dr Laurent Perrinet, Institut de Neurosciences de la Timone (CNRS / Aix-Marseille Université).
-- Production déléguée : Olivia Sappey / bOssa.
+- Œuvre : *Apparitions transitoires*, 2027. Mur nord, « Fluctuations » (trame polaire) : 4,1 × 1,7 m ; mur ouest, « Interférences » (trame de Young) : 6 × 1,7 m.
+- Matériaux : acier thermolaqué, verre architectural sérigraphié, aluminium sérigraphié, projecteurs LED.
+- Équipe collaborative : Étienne Rey, artiste plasticien et auteur de l'œuvre ; Olivia Sappey / bOssa, production déléguée ; Moscatelli, ingénierie et construction ; OutreNoir, création lumières.
+- Conception algorithmique en collaboration avec le Dr Laurent Perrinet, Institut des Neurosciences de la Timone (CNRS / AMU).
 - Commande publique / 1 % artistique, commanditaire : Métropole de Lyon.
 - Destination : INL-CPE, campus Doua, Villeurbanne (69).
 - Statut : en cours de réalisation (état au 24 octobre 2026).
