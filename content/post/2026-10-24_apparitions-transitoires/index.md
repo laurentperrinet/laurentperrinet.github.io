@@ -1,7 +1,7 @@
 ---
 title: Apparitions transitoires
 date: 2026-10-24 00:00:00
-lastmod: 2026-12-16 00:00:00
+lastmod: 2026-12-17 00:00:00
 authors:
 - etienne-rey
 - laurent-u-perrinet
@@ -46,7 +46,7 @@ Au nord, une géométrie polaire proche de l'organisation de la rétine ; à l'o
 - Œuvre : *Apparitions transitoires*, 2027. Mur nord, « Fluctuations » (trame polaire) : 4,1 × 1,7 m ; mur ouest, « Interférences » (trame de Young) : 6 × 1,7 m.
 - Matériaux : acier thermolaqué, verre architectural sérigraphié, aluminium sérigraphié, projecteurs LED.
 - Équipe collaborative : Étienne Rey, artiste plasticien et auteur de l'œuvre ; Olivia Sappey / bOssa, production déléguée ; Moscatelli, ingénierie et construction ; OutreNoir, création lumières.
-- Conception algorithmique en collaboration avec le Dr Laurent Perrinet, Institut des Neurosciences de la Timone (CNRS / AMU).
+- Conception scientifique en collaboration avec le Dr Laurent Perrinet, Institut des Neurosciences de la Timone (CNRS / AMU).
 - Commande publique / 1 % artistique, commanditaire : Métropole de Lyon.
 - Destination : INL-CPE, campus Doua, Villeurbanne (69).
 - Statut : en cours de réalisation (état au 24 octobre 2026).
