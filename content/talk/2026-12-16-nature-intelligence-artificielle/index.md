@@ -1,5 +1,5 @@
 ---
-title: "La nature de l'intelligence artificielle"
+title: La nature de l'intelligence artificielle
 date: 2026-12-16 12:00:00
 publishDate: '2026-12-15T20:30:00Z'
 authors:

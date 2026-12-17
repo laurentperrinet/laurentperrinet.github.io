@@ -13,7 +13,6 @@ tags:
 - sparse-coding
 publication: '*Using the ESS + Neuromorphic hardware Workshop,5th Oktober, 2011 at
   TU Dresden, Germany*'
-url_slides: 2011-10-05-brain-scales-ess-talk.pdf
 event: Using the ESS + Neuromorphic hardware Workshop
 event_url: https://brainscales.kip.uni-heidelberg.de/jss/AttendMeeting?m=showAgenda&meetingID=15
 location: TU Dresden, Germany

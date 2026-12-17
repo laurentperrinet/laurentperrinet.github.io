@@ -39,6 +39,8 @@ tags:
 - primary-visual-cortex
 - retinotopy
 event: Seminar at Université Grenoble Alpes
+projects:
+- open-science
 ---
 
 * Invited seminar at Université Grenoble Alpes, 2026-11-03, 10:30

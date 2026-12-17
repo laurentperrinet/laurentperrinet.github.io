@@ -43,7 +43,6 @@ publication: '*Neuromorphic Computing and Engineering*'
 publication_types:
 - article-journal
 doi: 10.1088/2634-4386/ad5d0f
-url_dataset: https://figshare.com/articles/media/HD_natural_images_database_for_sparse_coding/24167265?file=42404574
 image:
   focal_point: Smart
   preview_only: false

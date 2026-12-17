@@ -21,7 +21,6 @@ tags:
 - motion-perception
 - neuromorphic-computing
 publication: '*First GDR BioComp workshop, Saint-Paul de Vence, October 7th, 2015*'
-url_slides: https://laurentperrinet.github.io/sciblog/files/2015-10-07_Perrinet15biocomp_slides.pdf
 event: First GDR BioComp workshop
 event_url: http://gdr-biocomp.fr/colloque/
 location: Saint-Paul de Vence

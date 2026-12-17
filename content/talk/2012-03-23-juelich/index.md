@@ -13,7 +13,6 @@ tags:
 - neuromorphic-computing
 - primary-visual-cortex
 publication: '*2nd BrainScaleS Plenary Meeting - Friday, March 23rd, 2012*'
-url_slides: perrinet12wp5_handout.pdf
 event: Second BrainScaleS plenary Meeting - WP5
 location: Forschungszentrum Jülich
 links:

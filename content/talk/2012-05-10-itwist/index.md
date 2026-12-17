@@ -48,7 +48,6 @@ tags:
 - primary-visual-cortex
 - sparse-coding
 publication: '*iTWIST ''12 workshop*'
-url_slides: Perrinet12itwist.pdf
 event: iTWIST '12 workshop
 event_url: https://sites.google.com/site/itwist1st/home
 links:
