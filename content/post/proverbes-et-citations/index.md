@@ -248,7 +248,7 @@ summary: Proverbes et citations glanés au cours des années
 
 * Le peu que je sais , c'est à mon ignorance que je le dois .GUITRY , Sacha
 
-* TOULET , Paul-Jean "Apprends àte connaître : tu t'aimeras moins . Et à connaître les autres , tu ne les aimeras plus.
+* « Apprends à te connaître : tu t'aimeras moins. Et à connaître les autres, tu ne les aimeras plus. »  TOULET, Paul-Jean
 
 * Occam's razor : "Accept the simplest explanation that fits the data."
 
